@@ -5,7 +5,7 @@ Indicators for requests and files aimed at **SharePoint (ToolShell and related)*
 | File | What it holds |
 |---|---|
 | `ips.txt` | 0 addresses seen sending exploit requests (one per line) |
-| `ips.csv` | all 13 addresses, with kind (`exploit` or `scan`: only probes or tool checks), first and last seen, request count and user agents |
+| `ips.csv` | all 1 addresses, with kind (`exploit` or `scan`: only probes or tool checks), first and last seen, request count and user agents |
 | `hashes.csv` | 0 captured files: SHA-256, file name, type, size, download URL, VirusTotal and sandbox links, family |
 | `urls.csv` | 0 download URLs (query strings removed) and the file each served |
 | `stix.json` | the same as a STIX 2.1 bundle, TLP:CLEAR, one campaign for this vector |
