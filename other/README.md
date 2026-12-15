@@ -4,8 +4,8 @@ Indicators for requests and files aimed at **Other exploit activity**, seen by a
 
 | File | What it holds |
 |---|---|
-| `ips.txt` | 126 addresses seen sending exploit requests (one per line) |
-| `ips.csv` | all 147 addresses, with kind (`exploit` or `scan`: only probes or tool checks), first and last seen, request count and user agents |
+| `ips.txt` | 131 addresses seen sending exploit requests (one per line) |
+| `ips.csv` | all 158 addresses, with kind (`exploit` or `scan`: only probes or tool checks), first and last seen, request count and user agents |
 | `hashes.csv` | 0 captured files: SHA-256, file name, type, size, download URL, VirusTotal and sandbox links, family |
 | `urls.csv` | 0 download URLs (query strings removed) and the file each served |
 | `stix.json` | the same as a STIX 2.1 bundle, TLP:CLEAR, one campaign for this vector |

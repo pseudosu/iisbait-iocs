@@ -6,10 +6,10 @@ Each vector is the thing the attack was aimed at, taken from the request that ca
 
 | Vector | Directory | Addresses | Files | URLs |
 |---|---|---|---|---|
-| NemesIIS (CVE-2026-142748) | [`nemesiis/`](nemesiis/) | 100 | 56 | 37 |
+| NemesIIS (CVE-2026-142748) | [`nemesiis/`](nemesiis/) | 105 | 58 | 38 |
 | SharePoint (ToolShell and related) | [`sharepoint/`](sharepoint/) | 1 | 0 | 0 |
 | React2Shell | [`react2shell/`](react2shell/) | 3 | 0 | 0 |
-| Other exploit activity | [`other/`](other/) | 147 | 0 | 0 |
+| Other exploit activity | [`other/`](other/) | 158 | 0 | 0 |
 
 `all/` holds the same rows for every vector in one file each, with a `vector` column, and one STIX 2.1 bundle.
 
