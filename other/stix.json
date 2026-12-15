@@ -1867,6 +1867,23 @@
       "valid_from": "2026-12-13T00:00:00.000Z"
     },
     {
+      "created": "2026-12-15T00:00:00.000Z",
+      "id": "indicator--e564686d-1777-5ef3-9893-ab6323262d38",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "61.146.235.54",
+      "object_marking_refs": [
+        "marking-definition--66f395f9-04bf-5ff9-91c5-104c6ac1d4d4"
+      ],
+      "pattern": "[ipv4-addr:value = '61.146.235.54']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-15T00:00:00.000Z"
+    },
+    {
       "created": "2026-12-14T00:00:00.000Z",
       "id": "indicator--e9026720-2a29-5b33-ae96-12b557fbfe39",
       "indicator_types": [
@@ -2717,6 +2734,19 @@
       ],
       "relationship_type": "indicates",
       "source_ref": "indicator--2f6aa439-f16d-50aa-bafa-0264602dc969",
+      "spec_version": "2.1",
+      "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-15T00:00:00.000Z",
+      "id": "relationship--6182dadc-2a94-53d1-b6cd-be82c9c3dd4b",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--66f395f9-04bf-5ff9-91c5-104c6ac1d4d4"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--e564686d-1777-5ef3-9893-ab6323262d38",
       "spec_version": "2.1",
       "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
       "type": "relationship"
