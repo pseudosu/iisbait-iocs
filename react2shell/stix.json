@@ -1,0 +1,119 @@
+{
+  "id": "bundle--151cb0e4-2893-5bf6-bfc0-f63ac13c2b1b",
+  "objects": [
+    {
+      "created": "2026-12-14T00:00:00.000Z",
+      "description": "Exploitation of this vector as observed by a low-interaction honeypot. Attribution is a hypothesis, not a finding.",
+      "id": "campaign--5e9135e6-1b43-5949-9a81-8cc399a82668",
+      "modified": "2026-12-14T00:00:00.000Z",
+      "name": "React2Shell",
+      "object_marking_refs": [
+        "marking-definition--66f395f9-04bf-5ff9-91c5-104c6ac1d4d4"
+      ],
+      "spec_version": "2.1",
+      "type": "campaign"
+    },
+    {
+      "created": "2026-12-14T00:00:00.000Z",
+      "id": "indicator--1b0d414b-46fc-5e69-87b2-4c63960e06ac",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-14T00:00:00.000Z",
+      "name": "76.13.155.56",
+      "object_marking_refs": [
+        "marking-definition--66f395f9-04bf-5ff9-91c5-104c6ac1d4d4"
+      ],
+      "pattern": "[ipv4-addr:value = '76.13.155.56']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "created": "2026-12-14T00:00:00.000Z",
+      "id": "indicator--dff31a71-47d4-542c-8ffe-32214a396f2e",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-14T00:00:00.000Z",
+      "name": "34.61.29.137",
+      "object_marking_refs": [
+        "marking-definition--66f395f9-04bf-5ff9-91c5-104c6ac1d4d4"
+      ],
+      "pattern": "[ipv4-addr:value = '34.61.29.137']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "created": "2026-12-14T00:00:00.000Z",
+      "id": "indicator--f11ae0ec-7129-5ba5-ad0d-bdff61d902f9",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-14T00:00:00.000Z",
+      "name": "43.173.30.97",
+      "object_marking_refs": [
+        "marking-definition--66f395f9-04bf-5ff9-91c5-104c6ac1d4d4"
+      ],
+      "pattern": "[ipv4-addr:value = '43.173.30.97']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "created": "2022-10-01T00:00:00.000Z",
+      "definition": {
+        "statement": "TLP:CLEAR. Recipients can spread this to the world, there is no limit on disclosure."
+      },
+      "definition_type": "statement",
+      "id": "marking-definition--66f395f9-04bf-5ff9-91c5-104c6ac1d4d4",
+      "name": "TLP:CLEAR",
+      "spec_version": "2.1",
+      "type": "marking-definition"
+    },
+    {
+      "created": "2026-12-14T00:00:00.000Z",
+      "id": "relationship--46c4a2aa-0be2-53b1-ba8a-70b69bfef766",
+      "modified": "2026-12-14T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--66f395f9-04bf-5ff9-91c5-104c6ac1d4d4"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--dff31a71-47d4-542c-8ffe-32214a396f2e",
+      "spec_version": "2.1",
+      "target_ref": "campaign--5e9135e6-1b43-5949-9a81-8cc399a82668",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-14T00:00:00.000Z",
+      "id": "relationship--4b7dcb83-f46c-5462-aed0-7236d187e28c",
+      "modified": "2026-12-14T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--66f395f9-04bf-5ff9-91c5-104c6ac1d4d4"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--f11ae0ec-7129-5ba5-ad0d-bdff61d902f9",
+      "spec_version": "2.1",
+      "target_ref": "campaign--5e9135e6-1b43-5949-9a81-8cc399a82668",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-14T00:00:00.000Z",
+      "id": "relationship--d9817b3b-4b9c-5099-84a9-611ee7e8fb82",
+      "modified": "2026-12-14T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--66f395f9-04bf-5ff9-91c5-104c6ac1d4d4"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--1b0d414b-46fc-5e69-87b2-4c63960e06ac",
+      "spec_version": "2.1",
+      "target_ref": "campaign--5e9135e6-1b43-5949-9a81-8cc399a82668",
+      "type": "relationship"
+    }
+  ],
+  "type": "bundle"
+}

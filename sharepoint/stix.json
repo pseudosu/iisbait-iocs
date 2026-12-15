@@ -1,0 +1,29 @@
+{
+  "id": "bundle--08624d80-604a-552f-aa92-f959043972d6",
+  "objects": [
+    {
+      "created": "2026-12-12T00:00:00.000Z",
+      "description": "Exploitation of this vector as observed by a low-interaction honeypot. Attribution is a hypothesis, not a finding.",
+      "id": "campaign--1a40d240-c988-53c5-a3ad-75bc819474c1",
+      "modified": "2026-12-12T00:00:00.000Z",
+      "name": "SharePoint (ToolShell and related)",
+      "object_marking_refs": [
+        "marking-definition--66f395f9-04bf-5ff9-91c5-104c6ac1d4d4"
+      ],
+      "spec_version": "2.1",
+      "type": "campaign"
+    },
+    {
+      "created": "2022-10-01T00:00:00.000Z",
+      "definition": {
+        "statement": "TLP:CLEAR. Recipients can spread this to the world, there is no limit on disclosure."
+      },
+      "definition_type": "statement",
+      "id": "marking-definition--66f395f9-04bf-5ff9-91c5-104c6ac1d4d4",
+      "name": "TLP:CLEAR",
+      "spec_version": "2.1",
+      "type": "marking-definition"
+    }
+  ],
+  "type": "bundle"
+}

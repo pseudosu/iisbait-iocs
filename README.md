@@ -1,0 +1,25 @@
+# Observed exploitation indicators, by vector
+
+Indicators collected by low-interaction honeypots that imitate unpatched Windows servers (IIS, ASP.NET, SharePoint). Sensors in several regions contribute to the same set. Nothing sent to a honeypot is ever executed. Updated automatically. Last update: **2026-12-15**.
+
+Each vector is the thing the attack was aimed at, taken from the request that carried it. A request that matches several is filed under the first of the list below; a captured file is listed under every vector whose request delivered it, and an extracted file under its parent's.
+
+| Vector | Directory | Addresses | Files | URLs |
+|---|---|---|---|---|
+| NemesIIS (CVE-2026-142748) | [`nemesiis/`](nemesiis/) | 100 | 64 | 38 |
+| SharePoint (ToolShell and related) | [`sharepoint/`](sharepoint/) | 13 | 0 | 0 |
+| React2Shell | [`react2shell/`](react2shell/) | 3 | 0 | 0 |
+| Other exploit activity | [`other/`](other/) | 160 | 0 | 0 |
+
+`all/` holds the same rows for every vector in one file each, with a `vector` column, and one STIX 2.1 bundle.
+
+## Read this before blocking
+
+- Many source addresses are **other people's compromised servers**, not the attacker's own. Expect them to change hands. Use them for detection and short-lived blocks, not as permanent evidence against an owner.
+- Kind `scan` means the address only probed or ran a tool check; kind `exploit` means it sent an exploit request.
+- Download URLs point at attacker infrastructure or abused cloud storage. Do not open them on a machine you care about. Hashes are of malware: handle files in an isolated environment.
+- Attribution is a hypothesis: where a family or an operation is named, it is a possible overlap with the named public report.
+
+The NemesIIS (CVE-2026-142748) indicators have their own, richer repository.
+
+Provided as is. Released under CC0 1.0: use freely.
