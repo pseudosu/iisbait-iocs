@@ -4355,6 +4355,23 @@
       "valid_from": "2026-12-15T00:00:00.000Z"
     },
     {
+      "created": "2026-12-16T00:00:00.000Z",
+      "id": "indicator--9ad1ca39-8536-5b30-85d2-6a4571167b43",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-16T00:00:00.000Z",
+      "name": "195.28.188.183",
+      "object_marking_refs": [
+        "marking-definition--66f395f9-04bf-5ff9-91c5-104c6ac1d4d4"
+      ],
+      "pattern": "[ipv4-addr:value = '195.28.188.183']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-16T00:00:00.000Z"
+    },
+    {
       "created": "2026-12-11T00:00:00.000Z",
       "id": "indicator--9b0e2bdd-764d-57fb-ac05-c3419905b7de",
       "indicator_types": [
@@ -10991,6 +11008,19 @@
       "source_ref": "indicator--25719833-fcaa-53e9-b8c3-545bb4ce5f67",
       "spec_version": "2.1",
       "target_ref": "malware--2f1e382e-0059-5886-bade-49ce4246c41a",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-16T00:00:00.000Z",
+      "id": "relationship--b1132a18-98df-5c10-b741-832cc86810af",
+      "modified": "2026-12-16T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--66f395f9-04bf-5ff9-91c5-104c6ac1d4d4"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--9ad1ca39-8536-5b30-85d2-6a4571167b43",
+      "spec_version": "2.1",
+      "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
       "type": "relationship"
     },
     {
