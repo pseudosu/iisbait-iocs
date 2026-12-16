@@ -4,9 +4,9 @@ Indicators for requests and files aimed at **NemesIIS (CVE-2026-142748)**, seen 
 
 | File | What it holds |
 |---|---|
-| `ips.txt` | 128 addresses seen sending exploit requests (one per line) |
-| `ips.csv` | all 129 addresses, with kind (`exploit` or `scan`: only probes or tool checks), first and last seen, request count and user agents |
-| `hashes.csv` | 85 captured files: SHA-256, file name, type, size, download URL, VirusTotal and sandbox links, family |
+| `ips.txt` | 131 addresses seen sending exploit requests (one per line) |
+| `ips.csv` | all 131 addresses, with kind (`exploit` or `scan`: only probes or tool checks), first and last seen, request count and user agents |
+| `hashes.csv` | 86 captured files: SHA-256, file name, type, size, download URL, VirusTotal and sandbox links, family |
 | `urls.csv` | 42 download URLs (query strings removed) and the file each served |
 | `c2.csv`, `c2.txt` | 4 command-and-control endpoints (host:port) an analyst recovered from the code of a captured file by static analysis; the file was never run and the address never contacted. Columns: value, ip, port, sha256, family_or_label (a short description, not an attribution), first_seen (day the file was first captured), method |
 | `stix.json` | the same as a STIX 2.1 bundle, TLP:CLEAR, one campaign for this vector |
