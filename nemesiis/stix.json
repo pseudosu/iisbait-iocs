@@ -2667,6 +2667,23 @@
       "valid_from": "2026-12-13T00:00:00.000Z"
     },
     {
+      "created": "2026-12-16T00:00:00.000Z",
+      "id": "indicator--d0bf21a0-1c39-5442-ae83-4224338ef0b1",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-16T00:00:00.000Z",
+      "name": "c7d8b9c3d28758b121b2286fa373c79ccc6bcaf52f956120e254c291db679e6d",
+      "object_marking_refs": [
+        "marking-definition--66f395f9-04bf-5ff9-91c5-104c6ac1d4d4"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = 'c7d8b9c3d28758b121b2286fa373c79ccc6bcaf52f956120e254c291db679e6d']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-16T00:00:00.000Z"
+    },
+    {
       "created": "2026-12-13T00:00:00.000Z",
       "id": "indicator--d0efb726-3c47-50fa-8c47-2b269f9b339e",
       "indicator_types": [
@@ -4243,6 +4260,19 @@
       ],
       "relationship_type": "indicates",
       "source_ref": "indicator--d44df5d7-42fb-584c-ae52-29a0d4f37638",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-16T00:00:00.000Z",
+      "id": "relationship--491076d3-7ba5-5ebc-8868-f4a59567e01c",
+      "modified": "2026-12-16T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--66f395f9-04bf-5ff9-91c5-104c6ac1d4d4"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--d0bf21a0-1c39-5442-ae83-4224338ef0b1",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
       "type": "relationship"
