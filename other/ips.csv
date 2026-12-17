@@ -1,6 +1,7 @@
 ip,kind,first_seen,last_seen,requests,user_agents
 102.132.149.139,exploit,2026-12-14,2026-12-14,1,Mozilla/5.0
 103.125.241.43,scan,2026-12-14,2026-12-14,1,
+103.140.23.77,scan,2026-12-17,2026-12-17,1,Python WinRM client
 103.16.248.198,scan,2026-12-16,2026-12-16,1,Python WinRM client
 103.186.77.17,exploit,2026-12-12,2026-12-12,1,
 103.20.212.141,scan,2026-12-14,2026-12-14,1,
@@ -37,6 +38,7 @@ ip,kind,first_seen,last_seen,requests,user_agents
 121.123.93.162,scan,2026-12-16,2026-12-16,2,Python WinRM client
 123.10.153.127,exploit,2026-12-17,2026-12-17,1,
 123.168.184.102,exploit,2026-12-16,2026-12-16,1,Mozilla/5.0
+123.58.250.20,scan,2026-12-17,2026-12-17,2,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 129.213.151.234,scan,2026-12-16,2026-12-16,1,Mozilla/5.0 (compatible; research-scan/1.0)
 13.86.117.18,scan,2026-12-17,2026-12-17,1,Mozilla/5.0 zgrab/0.x
 134.209.121.197,scan,2026-12-16,2026-12-16,2,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.3"
@@ -65,12 +67,15 @@ ip,kind,first_seen,last_seen,requests,user_agents
 172.180.64.97,exploit,2026-12-15,2026-12-15,1,Mozilla/5.0 zgrab/0.x
 172.206.227.239,scan,2026-12-12,2026-12-16,2,Mozilla/5.0 zgrab/0.x
 172.210.9.208,scan,2026-12-15,2026-12-15,1,Mozilla/5.0 zgrab/0.x
+172.71.130.242,scan,2026-12-17,2026-12-17,2,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+172.71.130.243,scan,2026-12-17,2026-12-17,3,Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 175.107.2.184,exploit,2026-12-17,2026-12-17,1,
 175.11.241.213,exploit,2026-12-16,2026-12-16,4,Mozilla/5.0
 175.11.68.158,exploit,2026-12-14,2026-12-14,1,Mozilla/5.0
 176.74.73.92,exploit,2026-12-16,2026-12-16,1,"Hello, world"
 177.253.158.111,exploit,2026-12-14,2026-12-15,4,Mozilla/5.0
 177.71.52.254,exploit,2026-12-14,2026-12-14,3,Mozilla/5.0
+177.71.53.13,exploit,2026-12-17,2026-12-17,1,Mozilla/5.0
 179.1.224.60,exploit,2026-12-14,2026-12-15,3,Mozilla/5.0
 179.43.140.215,scan,2026-12-14,2026-12-14,1,
 179.96.190.10,exploit,2026-12-16,2026-12-16,1,Mozilla/5.0
@@ -82,11 +87,11 @@ ip,kind,first_seen,last_seen,requests,user_agents
 181.224.223.212,exploit,2026-12-15,2026-12-15,3,Mozilla/5.0
 181.224.223.221,exploit,2026-12-16,2026-12-17,4,Mozilla/5.0
 181.224.223.222,exploit,2026-12-16,2026-12-16,13,Mozilla/5.0
-181.224.223.223,exploit,2026-12-16,2026-12-17,2,Mozilla/5.0
+181.224.223.223,exploit,2026-12-16,2026-12-17,4,Mozilla/5.0
 181.224.223.224,exploit,2026-12-16,2026-12-17,7,Mozilla/5.0
 181.224.223.242,exploit,2026-12-16,2026-12-16,4,Mozilla/5.0
 181.224.223.53,exploit,2026-12-15,2026-12-15,1,Mozilla/5.0
-181.224.223.61,exploit,2026-12-15,2026-12-15,1,Mozilla/5.0
+181.224.223.61,exploit,2026-12-15,2026-12-17,2,Mozilla/5.0
 181.224.223.62,exploit,2026-12-15,2026-12-15,1,Mozilla/5.0
 181.80.25.128,exploit,2026-12-14,2026-12-16,21,Mozilla/5.0
 181.80.25.20,exploit,2026-12-17,2026-12-17,1,Mozilla/5.0
@@ -114,6 +119,8 @@ ip,kind,first_seen,last_seen,requests,user_agents
 188.28.144.34,exploit,2026-12-14,2026-12-14,1,Mozilla/5.0
 189.157.49.91,scan,2026-12-16,2026-12-17,2,
 190.13.85.83,exploit,2026-12-15,2026-12-15,1,Mozilla/5.0
+190.142.193.88,exploit,2026-12-17,2026-12-17,1,Mozilla/5.0
+190.142.197.254,exploit,2026-12-17,2026-12-17,1,Mozilla/5.0
 190.142.235.61,exploit,2026-12-15,2026-12-15,1,Mozilla/5.0
 190.142.25.6,exploit,2026-12-16,2026-12-16,2,Mozilla/5.0
 190.142.27.139,exploit,2026-12-16,2026-12-16,1,Mozilla/5.0
@@ -140,8 +147,11 @@ ip,kind,first_seen,last_seen,requests,user_agents
 20.163.168.220,scan,2026-12-15,2026-12-15,1,Mozilla/5.0 zgrab/0.x
 20.46.228.207,scan,2026-12-16,2026-12-16,1,Mozilla/5.0 zgrab/0.x
 20.55.101.155,exploit,2026-12-13,2026-12-13,1,Mozilla/5.0 zgrab/0.x
+20.55.25.219,scan,2026-12-17,2026-12-17,1,Mozilla/5.0 zgrab/0.x
+20.65.179.77,scan,2026-12-17,2026-12-17,1,Mozilla/5.0 zgrab/0.x
 20.83.44.118,scan,2026-12-15,2026-12-15,1,Mozilla/5.0 zgrab/0.x
 20.98.154.244,scan,2026-12-17,2026-12-17,1,Mozilla/5.0 zgrab/0.x
+20.98.162.230,scan,2026-12-17,2026-12-17,1,Mozilla/5.0 zgrab/0.x
 200.124.110.89,exploit,2026-12-11,2026-12-11,1,Mozilla/5.0
 200.138.46.249,scan,2026-12-14,2026-12-14,1,
 200.39.134.57,exploit,2026-12-15,2026-12-15,2,Mozilla/5.0
@@ -158,7 +168,8 @@ ip,kind,first_seen,last_seen,requests,user_agents
 200.69.58.22,exploit,2026-12-15,2026-12-15,1,Mozilla/5.0
 200.69.61.209,exploit,2026-12-14,2026-12-14,1,Mozilla/5.0
 200.69.63.172,exploit,2026-12-14,2026-12-14,1,Mozilla/5.0
-200.8.254.62,exploit,2026-12-17,2026-12-17,3,Mozilla/5.0
+200.8.254.62,exploit,2026-12-17,2026-12-17,8,Mozilla/5.0
+200.8.33.251,exploit,2026-12-17,2026-12-17,1,Mozilla/5.0
 200.8.82.169,exploit,2026-12-16,2026-12-16,1,Mozilla/5.0
 200.8.95.204,exploit,2026-12-16,2026-12-16,27,Mozilla/5.0
 200.81.160.241,exploit,2026-12-15,2026-12-15,1,Mozilla/5.0
@@ -192,6 +203,7 @@ ip,kind,first_seen,last_seen,requests,user_agents
 216.244.194.175,exploit,2026-12-14,2026-12-14,1,Mozilla/5.0
 216.244.194.23,exploit,2026-12-15,2026-12-15,1,Mozilla/5.0
 216.244.194.57,exploit,2026-12-14,2026-12-14,1,Mozilla/5.0
+216.244.199.83,exploit,2026-12-17,2026-12-17,1,Mozilla/5.0
 216.244.201.15,exploit,2026-12-16,2026-12-16,1,Mozilla/5.0
 216.244.210.149,exploit,2026-12-15,2026-12-15,2,Mozilla/5.0
 216.244.228.146,exploit,2026-12-15,2026-12-16,2,Mozilla/5.0
@@ -219,6 +231,7 @@ ip,kind,first_seen,last_seen,requests,user_agents
 38.255.32.190,scan,2026-12-12,2026-12-17,50,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126
 4.150.187.10,scan,2026-12-17,2026-12-17,1,Mozilla/5.0 zgrab/0.x
 40.119.45.52,scan,2026-12-15,2026-12-15,1,Mozilla/5.0 zgrab/0.x
+40.124.178.105,scan,2026-12-17,2026-12-17,1,Mozilla/5.0 zgrab/0.x
 40.124.179.252,scan,2026-12-17,2026-12-17,1,Mozilla/5.0 zgrab/0.x
 40.124.80.46,scan,2026-12-17,2026-12-17,1,Mozilla/5.0 zgrab/0.x
 40.124.84.5,scan,2026-12-16,2026-12-16,1,Mozilla/5.0 zgrab/0.x
@@ -263,6 +276,7 @@ ip,kind,first_seen,last_seen,requests,user_agents
 52.180.140.72,scan,2026-12-15,2026-12-15,1,Mozilla/5.0 zgrab/0.x
 57.154.208.65,scan,2026-12-16,2026-12-16,1,Mozilla/5.0 zgrab/0.x
 58.34.140.170,scan,2026-12-16,2026-12-16,1,Python WinRM client
+58.47.107.143,exploit,2026-12-17,2026-12-17,1,Mozilla/5.0
 59.178.0.20,exploit,2026-12-14,2026-12-14,1,Mozilla/5.0
 59.178.182.67,exploit,2026-12-15,2026-12-15,1,Mozilla/5.0
 59.180.138.32,exploit,2026-12-14,2026-12-14,5,Mozilla/5.0
@@ -307,6 +321,7 @@ ip,kind,first_seen,last_seen,requests,user_agents
 91.92.40.188,scan,2026-12-12,2026-12-12,1,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 92.124.142.136,scan,2026-12-16,2026-12-16,1,Python WinRM client
 93.159.221.53,scan,2026-12-15,2026-12-15,1,
+93.41.254.130,exploit,2026-12-17,2026-12-17,4,Mozilla/5.0
 94.143.220.246,scan,2026-12-17,2026-12-17,2,
 95.137.137.209,exploit,2026-12-11,2026-12-11,1,"Hello, world"
 95.137.165.118,exploit,2026-12-12,2026-12-12,1,"Hello, world"
