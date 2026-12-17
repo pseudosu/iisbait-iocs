@@ -3,23 +3,39 @@
   "objects": [
     {
       "created": "2026-12-12T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "description": "Exploitation of this vector as observed by a low-interaction honeypot. Attribution is a hypothesis, not a finding.",
       "id": "campaign--1a40d240-c988-53c5-a3ad-75bc819474c1",
       "modified": "2026-12-12T00:00:00.000Z",
       "name": "SharePoint (ToolShell and related)",
       "object_marking_refs": [
-        "marking-definition--66f395f9-04bf-5ff9-91c5-104c6ac1d4d4"
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
       "spec_version": "2.1",
       "type": "campaign"
     },
     {
       "created": "2022-10-01T00:00:00.000Z",
-      "definition": {
-        "statement": "TLP:CLEAR. Recipients can spread this to the world, there is no limit on disclosure."
+      "description": "A network of low-interaction honeypots that imitate unpatched Windows servers.",
+      "id": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "identity_class": "system",
+      "modified": "2022-10-01T00:00:00.000Z",
+      "name": "Honeypot sensor network",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2022-10-01T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--60a3c5c5-0d10-413e-aab3-9e08dde9e88d": {
+          "extension_type": "property-extension",
+          "tlp_2_0": "clear"
+        }
       },
-      "definition_type": "statement",
-      "id": "marking-definition--66f395f9-04bf-5ff9-91c5-104c6ac1d4d4",
+      "id": "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
       "name": "TLP:CLEAR",
       "spec_version": "2.1",
       "type": "marking-definition"

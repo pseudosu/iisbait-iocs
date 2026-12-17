@@ -9,9 +9,9 @@ Each vector is the thing the attack was aimed at, taken from the request that ca
 | NemesIIS (CVE-2026-142748) | [`nemesiis/`](nemesiis/) | 140 | 86 | 42 |
 | SharePoint (ToolShell and related) | [`sharepoint/`](sharepoint/) | 2 | 0 | 0 |
 | React2Shell | [`react2shell/`](react2shell/) | 3 | 0 | 0 |
-| Other exploit activity | [`other/`](other/) | 310 | 0 | 0 |
+| Other exploit activity | [`other/`](other/) | 312 | 0 | 0 |
 
-`all/` holds the same rows for every vector in one file each, with a `vector` column, and one STIX 2.1 bundle. `c2.csv` lists command-and-control endpoints that an analyst read out of the code of a captured file by static analysis (never run, never contacted); each is a confirmed finding about that file, and a label there describes the file, it does not attribute it.
+`all/` holds the same rows for every vector in one file each, with a `vector` column, and one STIX 2.1 bundle (also at `stix/bundle.json`). `c2.csv` lists command-and-control endpoints that an analyst read out of the code of a captured file by static analysis (never run, never contacted); each is a confirmed finding about that file, and a label there describes the file, it does not attribute it.
 
 ## Read this before blocking
 
@@ -21,5 +21,9 @@ Each vector is the thing the attack was aimed at, taken from the request that ca
 - Attribution is a hypothesis: where a family or an operation is named, it is a possible overlap with the named public report.
 
 The NemesIIS (CVE-2026-142748) indicators have their own, richer repository.
+
+## Changes
+
+- 2026-12-16: STIX bundles use the official TLP 2.0 TLP:CLEAR marking-definition (`marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487`) instead of a homemade statement marking, and file object ids follow the spec (UUIDv5). Ids of those objects changed once. New: a sensor identity, sightings, infrastructure objects, `valid_until` on address and URL indicators, and the bundle at `stix/bundle.json`.
 
 Provided as is. Released under CC0 1.0: use freely.
