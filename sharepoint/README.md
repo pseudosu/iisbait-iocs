@@ -1,6 +1,6 @@
 # SharePoint (ToolShell and related)
 
-Indicators for requests and files aimed at **SharePoint (ToolShell and related)**, seen by a network of low-interaction honeypots that imitate unpatched Windows servers. Nothing sent to a honeypot is ever executed. Last update: **2026-12-17**.
+Indicators for requests and files aimed at **SharePoint (ToolShell and related)**, seen by a network of low-interaction honeypots that imitate unpatched Windows servers. Nothing sent to a honeypot is ever executed. Last update: **2026-12-18**.
 
 | File | What it holds |
 |---|---|
