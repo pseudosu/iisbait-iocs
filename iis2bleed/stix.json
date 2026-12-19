@@ -1,0 +1,96 @@
+{
+  "id": "bundle--269d710e-8b46-5061-b41f-899bdea5fa1a",
+  "objects": [
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Exploitation of this vector as observed by a low-interaction honeypot. Attribution is a hypothesis, not a finding.",
+      "id": "campaign--4e5bbc93-fcd0-5d2b-a339-4e645ca3caf1",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "name": "IIS2Bleed (CVE-2026-145705)",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "campaign"
+    },
+    {
+      "created": "2022-10-01T00:00:00.000Z",
+      "description": "A network of low-interaction honeypots that imitate unpatched Windows servers.",
+      "id": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "identity_class": "system",
+      "modified": "2022-10-01T00:00:00.000Z",
+      "name": "Honeypot sensor network",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "identity"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "indicator--18edddf4-4535-5c0b-8fb7-4c8903c8f437",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-19T00:00:00.000Z",
+      "name": "170.231.239.86",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[ipv4-addr:value = '170.231.239.86']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-19T00:00:00.000Z",
+      "valid_until": "2027-01-18T00:00:00.000Z"
+    },
+    {
+      "created": "2022-10-01T00:00:00.000Z",
+      "extensions": {
+        "extension-definition--60a3c5c5-0d10-413e-aab3-9e08dde9e88d": {
+          "extension_type": "property-extension",
+          "tlp_2_0": "clear"
+        }
+      },
+      "id": "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+      "name": "TLP:CLEAR",
+      "spec_version": "2.1",
+      "type": "marking-definition"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--e9e04723-0566-58d4-abd4-7b611e50cf19",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--18edddf4-4535-5c0b-8fb7-4c8903c8f437",
+      "spec_version": "2.1",
+      "target_ref": "campaign--4e5bbc93-fcd0-5d2b-a339-4e645ca3caf1",
+      "type": "relationship"
+    },
+    {
+      "count": 16,
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "first_seen": "2026-12-19T00:00:00.000Z",
+      "id": "sighting--035917af-7073-5b43-9087-669769fdb355",
+      "last_seen": "2026-12-19T00:00:00.000Z",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "sighting_of_ref": "indicator--18edddf4-4535-5c0b-8fb7-4c8903c8f437",
+      "spec_version": "2.1",
+      "type": "sighting",
+      "where_sighted_refs": [
+        "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0"
+      ]
+    }
+  ],
+  "type": "bundle"
+}
