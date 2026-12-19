@@ -4,8 +4,8 @@ Indicators for requests and files aimed at **NemesIIS (CVE-2026-142748)**, seen 
 
 | File | What it holds |
 |---|---|
-| `ips.txt` | 257 addresses seen sending exploit requests (one per line) |
-| `ips.csv` | all 258 addresses, with kind (`exploit` or `scan`: only probes or tool checks), first and last seen, request count and user agents |
+| `ips.txt` | 258 addresses seen sending exploit requests (one per line) |
+| `ips.csv` | all 259 addresses, with kind (`exploit` or `scan`: only probes or tool checks), first and last seen, request count and user agents |
 | `hashes.csv` | 98 captured files: SHA-256, file name, type, size, download URL, VirusTotal and sandbox links, family |
 | `urls.csv` | 52 download URLs (query strings removed) and the file each served |
 | `c2.csv`, `c2.txt` | 6 command-and-control endpoints (host:port) an analyst recovered from the code of a captured file by static analysis; the file was never run and the address never contacted. Columns: value, ip, port, sha256, family_or_label (a short description, not an attribution), first_seen (day the file was first captured), method |
