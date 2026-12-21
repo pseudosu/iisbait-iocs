@@ -42,6 +42,7 @@ Working directory on a node: `/tmp/.knode`; marker files `/tmp/.hd_once` and `/t
 
 - `146.59.144.68`
 - `161.97.178.227`
+- `185.242.3.103`
 - `34.61.29.137`
 - `43.173.30.97`
 - `76.13.155.56`
