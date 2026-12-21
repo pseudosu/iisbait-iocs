@@ -516,6 +516,26 @@
       "valid_until": "2027-01-15T00:00:00.000Z"
     },
     {
+      "created": "2026-12-13T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "id": "indicator--070d756c-a83d-54cf-b2f4-554482eeb729",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-19T00:00:00.000Z",
+      "name": "45.39.198.18:8081",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[ipv4-addr:value = '45.39.198.18' AND network-traffic:dst_port = 8081]",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-13T00:00:00.000Z",
+      "valid_until": "2027-01-18T00:00:00.000Z"
+    },
+    {
       "created": "2026-12-17T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "indicator--072424de-1ba5-5c77-ad67-a960c485c411",
@@ -815,6 +835,26 @@
       "type": "indicator",
       "valid_from": "2026-12-15T00:00:00.000Z",
       "valid_until": "2027-01-15T00:00:00.000Z"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "id": "indicator--0aaf85c8-175e-57a7-80a0-559a09754eb2",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-19T00:00:00.000Z",
+      "name": "mirror2.q2e.biz:8081",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[domain-name:value = 'mirror2.q2e.biz' AND network-traffic:dst_port = 8081]",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-19T00:00:00.000Z",
+      "valid_until": "2027-01-18T00:00:00.000Z"
     },
     {
       "created": "2026-12-14T00:00:00.000Z",
@@ -2027,6 +2067,26 @@
       "valid_until": "2027-01-14T00:00:00.000Z"
     },
     {
+      "created": "2026-12-20T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "id": "indicator--1ac3d4c5-e9ef-552a-84df-ccf891ff9fa6",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-20T00:00:00.000Z",
+      "name": "cdn.showopenai.com:443",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[domain-name:value = 'cdn.showopenai.com' AND network-traffic:dst_port = 443]",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-20T00:00:00.000Z",
+      "valid_until": "2027-01-19T00:00:00.000Z"
+    },
+    {
       "created": "2026-12-15T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "indicator--1aca835b-b9de-5daa-a46e-4e83f5e76584",
@@ -2722,6 +2782,25 @@
       "type": "indicator",
       "valid_from": "2026-12-20T00:00:00.000Z",
       "valid_until": "2027-01-19T00:00:00.000Z"
+    },
+    {
+      "created": "2026-12-21T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "indicator--23548166-00a5-5854-96ef-dd5042551c41",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-21T00:00:00.000Z",
+      "name": "45.174.14.90",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[ipv4-addr:value = '45.174.14.90']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-21T00:00:00.000Z",
+      "valid_until": "2027-01-20T00:00:00.000Z"
     },
     {
       "created": "2026-12-14T00:00:00.000Z",
@@ -3422,6 +3501,26 @@
       "type": "indicator",
       "valid_from": "2026-12-19T00:00:00.000Z",
       "valid_until": "2027-01-18T00:00:00.000Z"
+    },
+    {
+      "created": "2026-12-17T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "id": "indicator--2cfd4f2a-d68e-50c7-a7c4-989ea54dc159",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-20T00:00:00.000Z",
+      "name": "128.14.224.248:8081",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[ipv4-addr:value = '128.14.224.248' AND network-traffic:dst_port = 8081]",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-17T00:00:00.000Z",
+      "valid_until": "2027-01-19T00:00:00.000Z"
     },
     {
       "created": "2026-12-19T00:00:00.000Z",
@@ -5993,6 +6092,25 @@
       "type": "indicator",
       "valid_from": "2026-12-14T00:00:00.000Z",
       "valid_until": "2027-01-13T00:00:00.000Z"
+    },
+    {
+      "created": "2026-12-21T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "indicator--4ab1ef31-706e-5b2a-b52b-063ede604a93",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-21T00:00:00.000Z",
+      "name": "14.38.76.93",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[ipv4-addr:value = '14.38.76.93']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-21T00:00:00.000Z",
+      "valid_until": "2027-01-20T00:00:00.000Z"
     },
     {
       "created": "2026-12-19T00:00:00.000Z",
@@ -13947,6 +14065,26 @@
       "valid_until": "2027-01-13T00:00:00.000Z"
     },
     {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "id": "indicator--b579f7c8-5344-5043-84ac-8f09311f0784",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-19T00:00:00.000Z",
+      "name": "cdn.showopenai.com:8081",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[domain-name:value = 'cdn.showopenai.com' AND network-traffic:dst_port = 8081]",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-19T00:00:00.000Z",
+      "valid_until": "2027-01-18T00:00:00.000Z"
+    },
+    {
       "created": "2026-12-17T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "indicator--b59ca8b2-b5de-5152-b573-3492bcd03543",
@@ -15173,6 +15311,26 @@
       "valid_until": "2027-01-20T00:00:00.000Z"
     },
     {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "id": "indicator--c6947f49-5e2c-57d2-a037-278100270a19",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-19T00:00:00.000Z",
+      "name": "45.198.224.20:80",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[ipv4-addr:value = '45.198.224.20' AND network-traffic:dst_port = 80]",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-19T00:00:00.000Z",
+      "valid_until": "2027-01-18T00:00:00.000Z"
+    },
+    {
       "created": "2026-12-18T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "indicator--c69fa45d-cf32-5d1d-abee-b31324b6039d",
@@ -15379,6 +15537,26 @@
       "spec_version": "2.1",
       "type": "indicator",
       "valid_from": "2026-12-20T00:00:00.000Z",
+      "valid_until": "2027-01-19T00:00:00.000Z"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "id": "indicator--c9e9c291-5d0b-5212-b1e0-ccf9211ae20c",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-20T00:00:00.000Z",
+      "name": "sync.showopenai.com:443",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[domain-name:value = 'sync.showopenai.com' AND network-traffic:dst_port = 443]",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-19T00:00:00.000Z",
       "valid_until": "2027-01-19T00:00:00.000Z"
     },
     {
@@ -20081,6 +20259,22 @@
       "type": "infrastructure"
     },
     {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Endpoint recovered from the code of a captured file by static analysis.",
+      "id": "infrastructure--32da9cc4-98e0-5b20-bd68-e681a1265929",
+      "infrastructure_types": [
+        "command-and-control"
+      ],
+      "modified": "2026-12-19T00:00:00.000Z",
+      "name": "cdn.showopenai.com:8081",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "infrastructure"
+    },
+    {
       "created": "2026-12-18T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "description": "Host that served a captured file when it was fetched; it may be a compromised or abused third-party service.",
@@ -20145,6 +20339,38 @@
       "type": "infrastructure"
     },
     {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Endpoint recovered from the code of a captured file by static analysis.",
+      "id": "infrastructure--5b1bcce4-1a2f-5657-9bad-33653573cf43",
+      "infrastructure_types": [
+        "command-and-control"
+      ],
+      "modified": "2026-12-19T00:00:00.000Z",
+      "name": "45.198.224.20:80",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "infrastructure"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Endpoint recovered from the code of a captured file by static analysis.",
+      "id": "infrastructure--5dba38cb-5bb2-50b1-ab86-adf6cab72ac3",
+      "infrastructure_types": [
+        "command-and-control"
+      ],
+      "modified": "2026-12-20T00:00:00.000Z",
+      "name": "sync.showopenai.com:443",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "infrastructure"
+    },
+    {
       "created": "2026-12-16T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "description": "Endpoint recovered from the code of a captured file by static analysis.",
@@ -20195,6 +20421,22 @@
     {
       "created": "2026-12-20T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Endpoint recovered from the code of a captured file by static analysis.",
+      "id": "infrastructure--62a6d9fa-f559-5b7a-a8f9-d9730655b244",
+      "infrastructure_types": [
+        "command-and-control"
+      ],
+      "modified": "2026-12-20T00:00:00.000Z",
+      "name": "cdn.showopenai.com:443",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "infrastructure"
+    },
+    {
+      "created": "2026-12-20T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "description": "Host that served a captured file when it was fetched; it may be a compromised or abused third-party service.",
       "id": "infrastructure--6deb19f1-2be3-5e1c-a3e6-134cdb7f40c7",
       "infrastructure_types": [
@@ -20234,6 +20476,22 @@
       ],
       "modified": "2026-12-14T00:00:00.000Z",
       "name": "103.89.58.210",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "infrastructure"
+    },
+    {
+      "created": "2026-12-13T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Endpoint recovered from the code of a captured file by static analysis.",
+      "id": "infrastructure--93d70f78-7cdd-5de7-bbb8-2ddf054a9b44",
+      "infrastructure_types": [
+        "command-and-control"
+      ],
+      "modified": "2026-12-19T00:00:00.000Z",
+      "name": "45.39.198.18:8081",
       "object_marking_refs": [
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
@@ -20353,6 +20611,22 @@
       "type": "infrastructure"
     },
     {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Endpoint recovered from the code of a captured file by static analysis.",
+      "id": "infrastructure--c5c7b623-e20a-5692-94fa-3c4e5b417b08",
+      "infrastructure_types": [
+        "command-and-control"
+      ],
+      "modified": "2026-12-19T00:00:00.000Z",
+      "name": "mirror2.q2e.biz:8081",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "infrastructure"
+    },
+    {
       "created": "2026-12-14T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "description": "Host that served a captured file when it was fetched; it may be a compromised or abused third-party service.",
@@ -20426,6 +20700,22 @@
       ],
       "modified": "2026-12-13T00:00:00.000Z",
       "name": "45.39.198.18",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "infrastructure"
+    },
+    {
+      "created": "2026-12-17T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Endpoint recovered from the code of a captured file by static analysis.",
+      "id": "infrastructure--f31637b0-0f14-5699-bb2e-b30852d851e0",
+      "infrastructure_types": [
+        "command-and-control"
+      ],
+      "modified": "2026-12-20T00:00:00.000Z",
+      "name": "128.14.224.248:8081",
       "object_marking_refs": [
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
@@ -20507,12 +20797,40 @@
       "type": "malware"
     },
     {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Analyst label for the file; a description of what it does, not an attribution.",
+      "id": "malware--1ab5bb1f-ee59-509a-9505-2767df13e744",
+      "is_family": false,
+      "modified": "2026-12-19T00:00:00.000Z",
+      "name": "kxdrop XMRig dropper (hashrate report endpoint)",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "malware"
+    },
+    {
       "created": "2026-12-16T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "malware--2f1e382e-0059-5886-bade-49ce4246c41a",
       "is_family": true,
       "modified": "2026-12-16T00:00:00.000Z",
       "name": "juicypotato",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "malware"
+    },
+    {
+      "created": "2026-12-13T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Analyst label for the file; a description of what it does, not an attribution.",
+      "id": "malware--59df6294-e588-5ae3-9aed-7be914879e1e",
+      "is_family": false,
+      "modified": "2026-12-20T00:00:00.000Z",
+      "name": "showopenai installer (payload host)",
       "object_marking_refs": [
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
@@ -20582,6 +20900,20 @@
       "is_family": false,
       "modified": "2026-12-18T00:00:00.000Z",
       "name": "Vision bot Go DDoS/SOCKS (static config decode)",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "malware"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Analyst label for the file; a description of what it does, not an attribution.",
+      "id": "malware--bb3a4f4f-ecd1-5688-bee6-a05bcc87feca",
+      "is_family": false,
+      "modified": "2026-12-19T00:00:00.000Z",
+      "name": "kxdrop XMRig dropper (fallback payload host)",
       "object_marking_refs": [
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
@@ -20979,6 +21311,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--05db187f-a69b-5461-bf01-b539000fcc8d",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--0aaf85c8-175e-57a7-80a0-559a09754eb2",
+      "spec_version": "2.1",
+      "target_ref": "infrastructure--c5c7b623-e20a-5692-94fa-3c4e5b417b08",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-17T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--0604f65e-c787-5957-b3ef-da20eb2e6ec0",
@@ -21231,6 +21577,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-20T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--0a1dcb03-8db6-54fa-8794-dfd3978289b7",
+      "modified": "2026-12-20T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--1ac3d4c5-e9ef-552a-84df-ccf891ff9fa6",
+      "spec_version": "2.1",
+      "target_ref": "infrastructure--62a6d9fa-f559-5b7a-a8f9-d9730655b244",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-19T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--0a22cbd8-fb98-5716-9252-59755895613e",
@@ -21455,6 +21815,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-13T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--0ea7a08f-be2f-50d4-9d7f-cda63cb46c56",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--070d756c-a83d-54cf-b2f4-554482eeb729",
+      "spec_version": "2.1",
+      "target_ref": "malware--59df6294-e588-5ae3-9aed-7be914879e1e",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-14T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--0ebe988b-4016-5537-b2ca-397ca6d7d2a3",
@@ -21564,6 +21938,20 @@
       "source_ref": "indicator--1e42190e-ed6c-504e-a735-f10f6a9682c0",
       "spec_version": "2.1",
       "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--0fa2f14c-16c3-5cb3-862d-384a56843b27",
+      "modified": "2026-12-20T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--c9e9c291-5d0b-5212-b1e0-ccf9211ae20c",
+      "spec_version": "2.1",
+      "target_ref": "malware--59df6294-e588-5ae3-9aed-7be914879e1e",
       "type": "relationship"
     },
     {
@@ -23373,6 +23761,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--2d11a5d3-b9b8-524f-aa27-d8c06155368f",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--c6947f49-5e2c-57d2-a037-278100270a19",
+      "spec_version": "2.1",
+      "target_ref": "malware--bb3a4f4f-ecd1-5688-bee6-a05bcc87feca",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-17T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--2d5e66d8-b8b8-50a6-a6ef-6af35c5b8944",
@@ -23648,6 +24050,20 @@
       ],
       "relationship_type": "indicates",
       "source_ref": "indicator--c3d0061d-8e7b-5c56-bf0a-fb6f081258ab",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-20T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--326983e0-fe00-5c3b-871e-1b98cfe15c35",
+      "modified": "2026-12-20T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--1ac3d4c5-e9ef-552a-84df-ccf891ff9fa6",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
       "type": "relationship"
@@ -24297,6 +24713,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-17T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--3ea7cd1a-fd67-5a6e-a45a-5baf0326cf6d",
+      "modified": "2026-12-17T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--416f0a33-dc51-50f2-be9d-6294ccbac2a5",
+      "spec_version": "2.1",
+      "target_ref": "malware--59df6294-e588-5ae3-9aed-7be914879e1e",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-14T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--3ec2ffae-3055-5de6-8510-b35308d1fd19",
@@ -24938,6 +25368,20 @@
       "source_ref": "indicator--7a14409a-9d86-5b66-b804-8122737116a5",
       "spec_version": "2.1",
       "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--47cf81fb-a26d-5f6a-9132-7a90827d8ebe",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--0aaf85c8-175e-57a7-80a0-559a09754eb2",
+      "spec_version": "2.1",
+      "target_ref": "malware--1ab5bb1f-ee59-509a-9505-2767df13e744",
       "type": "relationship"
     },
     {
@@ -25935,6 +26379,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-13T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--59fd515e-3db0-5bfd-857a-5101baa4f265",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--070d756c-a83d-54cf-b2f4-554482eeb729",
+      "spec_version": "2.1",
+      "target_ref": "infrastructure--93d70f78-7cdd-5de7-bbb8-2ddf054a9b44",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-15T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--5a8e3af7-ac99-5ca9-aa19-a48dbcb2eb2a",
@@ -25960,6 +26418,20 @@
       "source_ref": "indicator--23acce6e-eb75-5f5e-ae9e-92fdd659a8ae",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-18T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--5adbabea-5c34-548e-b6f6-5be955296d3e",
+      "modified": "2026-12-18T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--ea860aaa-3034-51b7-897f-fa9985b39f47",
+      "spec_version": "2.1",
+      "target_ref": "malware--59df6294-e588-5ae3-9aed-7be914879e1e",
       "type": "relationship"
     },
     {
@@ -26495,6 +26967,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--644d42ad-13fa-5936-8ba7-c8d4e1d8e2ad",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--785db498-2eeb-5551-b177-1e878c8733b1",
+      "spec_version": "2.1",
+      "target_ref": "malware--59df6294-e588-5ae3-9aed-7be914879e1e",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-15T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--6458afec-6432-5cb2-b43d-75e154103139",
@@ -26730,6 +27216,20 @@
       "source_ref": "indicator--7ca24066-be84-5ff8-943d-12eb499e5ebc",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-17T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--68c186be-bbf6-5cee-81e4-f65189cca598",
+      "modified": "2026-12-20T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--2cfd4f2a-d68e-50c7-a7c4-989ea54dc159",
+      "spec_version": "2.1",
+      "target_ref": "malware--59df6294-e588-5ae3-9aed-7be914879e1e",
       "type": "relationship"
     },
     {
@@ -27038,6 +27538,20 @@
       "source_ref": "indicator--fe299640-acef-529a-8950-75fb9c581b9a",
       "spec_version": "2.1",
       "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--6cc176ea-8239-5f95-954d-53c457069e07",
+      "modified": "2026-12-20T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--c9e9c291-5d0b-5212-b1e0-ccf9211ae20c",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
       "type": "relationship"
     },
     {
@@ -27685,6 +28199,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--740efe93-d4da-564c-8bea-c1f3f14d6eb0",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--b579f7c8-5344-5043-84ac-8f09311f0784",
+      "spec_version": "2.1",
+      "target_ref": "malware--59df6294-e588-5ae3-9aed-7be914879e1e",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-21T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--7422f45b-4b39-5d44-b79b-499663de72a2",
@@ -27750,6 +28278,20 @@
       ],
       "relationship_type": "indicates",
       "source_ref": "indicator--a6839da8-4ce1-5ed5-b31c-c77a51aa857f",
+      "spec_version": "2.1",
+      "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-21T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--74d7663d-c750-5c20-bb7d-55a078ef4be7",
+      "modified": "2026-12-21T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--23548166-00a5-5854-96ef-dd5042551c41",
       "spec_version": "2.1",
       "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
       "type": "relationship"
@@ -28301,6 +28843,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-17T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--8038aa04-f38c-521f-9450-7d9e24225f79",
+      "modified": "2026-12-20T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--2cfd4f2a-d68e-50c7-a7c4-989ea54dc159",
+      "spec_version": "2.1",
+      "target_ref": "infrastructure--f31637b0-0f14-5699-bb2e-b30852d851e0",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-16T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--8073048c-1599-52c9-a8ce-139b21024e4a",
@@ -28466,6 +29022,20 @@
       "source_ref": "indicator--3afef59c-504b-5553-b976-44c526cd7d88",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--82dfa13e-1239-567b-b9c5-b196c908b9f6",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--b579f7c8-5344-5043-84ac-8f09311f0784",
+      "spec_version": "2.1",
+      "target_ref": "infrastructure--32da9cc4-98e0-5b20-bd68-e681a1265929",
       "type": "relationship"
     },
     {
@@ -28676,6 +29246,20 @@
       "source_ref": "indicator--b4d93f63-4efd-567d-a1ec-e71898b28944",
       "spec_version": "2.1",
       "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--86bc44c3-648e-505b-8527-df4f590a97b9",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--c6947f49-5e2c-57d2-a037-278100270a19",
+      "spec_version": "2.1",
+      "target_ref": "infrastructure--5b1bcce4-1a2f-5657-9bad-33653573cf43",
       "type": "relationship"
     },
     {
@@ -29166,6 +29750,20 @@
       "source_ref": "indicator--e4f437e1-a824-53a3-93a3-5ff488208e17",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--8d5f305b-98bd-5a2c-b2ce-4035d7998417",
+      "modified": "2026-12-20T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--c9e9c291-5d0b-5212-b1e0-ccf9211ae20c",
+      "spec_version": "2.1",
+      "target_ref": "infrastructure--5dba38cb-5bb2-50b1-ab86-adf6cab72ac3",
       "type": "relationship"
     },
     {
@@ -29813,6 +30411,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-17T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--975318e2-36a8-5792-81b5-159dde3e21c7",
+      "modified": "2026-12-20T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--2cfd4f2a-d68e-50c7-a7c4-989ea54dc159",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-19T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--978e0b90-4c7a-549b-8cf5-09ba598c26bd",
@@ -29822,6 +30434,20 @@
       ],
       "relationship_type": "indicates",
       "source_ref": "indicator--1dd9a413-1a24-5fca-9086-12d98778637e",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--97a4efc8-270e-5e50-83cb-d972e85b15bf",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--b579f7c8-5344-5043-84ac-8f09311f0784",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
       "type": "relationship"
@@ -30249,6 +30875,20 @@
     {
       "created": "2026-12-19T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--9c4b8874-3021-57f5-bd47-4005ed59a99f",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--4eb7e79c-0bec-58b6-a288-d625dcf98dee",
+      "spec_version": "2.1",
+      "target_ref": "malware--bb3a4f4f-ecd1-5688-bee6-a05bcc87feca",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--9c664c35-704d-5e75-a10b-260c5bed6b47",
       "modified": "2026-12-19T00:00:00.000Z",
       "object_marking_refs": [
@@ -30328,6 +30968,20 @@
       "source_ref": "indicator--bc3fa133-1ff0-57a3-9f53-c46db25286a9",
       "spec_version": "2.1",
       "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--9ea6089e-4b0f-5518-acc9-36a1969b9739",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--c6947f49-5e2c-57d2-a037-278100270a19",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
       "type": "relationship"
     },
     {
@@ -30499,6 +31153,34 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--a22f5ef7-261d-58a5-bdc7-c05ef582a5f5",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--a4008c0c-4a46-5c73-8c3d-ca52c00e964e",
+      "spec_version": "2.1",
+      "target_ref": "malware--59df6294-e588-5ae3-9aed-7be914879e1e",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-20T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--a23b71bc-5355-5cc7-86ad-a72467e7e5f8",
+      "modified": "2026-12-20T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--1ac3d4c5-e9ef-552a-84df-ccf891ff9fa6",
+      "spec_version": "2.1",
+      "target_ref": "malware--59df6294-e588-5ae3-9aed-7be914879e1e",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-16T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--a25ab781-d094-580d-9fdb-6d29ae82de3c",
@@ -30538,6 +31220,20 @@
       "source_ref": "indicator--cda8d7cf-f471-5567-95f7-b603a1a916e1",
       "spec_version": "2.1",
       "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--a34a772d-4077-5792-8696-78ba24d37b08",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--0aaf85c8-175e-57a7-80a0-559a09754eb2",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
       "type": "relationship"
     },
     {
@@ -30762,6 +31458,20 @@
       "source_ref": "indicator--3f8aa3f0-4b88-5264-b3b4-86cdc324785f",
       "spec_version": "2.1",
       "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-13T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--a70fdb5a-f973-5825-90bb-6363c4bb4363",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--070d756c-a83d-54cf-b2f4-554482eeb729",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
       "type": "relationship"
     },
     {
@@ -34097,6 +34807,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--d7195a58-e13d-55da-a809-c6ad187471e0",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--4eb7e79c-0bec-58b6-a288-d625dcf98dee",
+      "spec_version": "2.1",
+      "target_ref": "malware--1ab5bb1f-ee59-509a-9505-2767df13e744",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-14T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--d791aa7d-971f-5f84-8f31-1d60bd57a6d9",
@@ -34699,6 +35423,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-21T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--e130fb6a-b9fc-57d5-b610-f69c336fcb34",
+      "modified": "2026-12-21T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--4ab1ef31-706e-5b2a-b52b-063ede604a93",
+      "spec_version": "2.1",
+      "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-12T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--e178f2b0-5827-50e8-93a8-ea0e1d208d18",
@@ -35074,6 +35812,20 @@
       "source_ref": "indicator--a365f43b-c62a-5e44-aada-05907e1c5c1a",
       "spec_version": "2.1",
       "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-20T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--e7f9c2ec-df0a-5bbe-a1c0-707d4675f78a",
+      "modified": "2026-12-20T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--4687f652-e551-5d83-a25a-919a03a99a59",
+      "spec_version": "2.1",
+      "target_ref": "malware--59df6294-e588-5ae3-9aed-7be914879e1e",
       "type": "relationship"
     },
     {
@@ -35760,6 +36512,20 @@
       "source_ref": "indicator--fdf36c36-7d3d-50d0-889e-2a72b0cc6741",
       "spec_version": "2.1",
       "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-13T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--f1e26c26-519f-56bb-a74a-9eb8d57cc86b",
+      "modified": "2026-12-13T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--2b4fd6c6-8295-588e-bd93-909ab0555a49",
+      "spec_version": "2.1",
+      "target_ref": "malware--59df6294-e588-5ae3-9aed-7be914879e1e",
       "type": "relationship"
     },
     {
@@ -37175,7 +37941,7 @@
       ]
     },
     {
-      "count": 5,
+      "count": 7,
       "created": "2026-12-21T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-21T00:00:00.000Z",
@@ -37373,7 +38139,7 @@
       ]
     },
     {
-      "count": 66,
+      "count": 132,
       "created": "2026-12-21T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-21T00:00:00.000Z",
@@ -39101,7 +39867,7 @@
       ]
     },
     {
-      "count": 9,
+      "count": 12,
       "created": "2026-12-21T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-21T00:00:00.000Z",
@@ -40685,7 +41451,7 @@
       ]
     },
     {
-      "count": 3,
+      "count": 4,
       "created": "2026-12-21T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-21T00:00:00.000Z",
@@ -41614,6 +42380,24 @@
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
       "sighting_of_ref": "indicator--bbf1c0dd-1295-57fd-9309-ae7700d84408",
+      "spec_version": "2.1",
+      "type": "sighting",
+      "where_sighted_refs": [
+        "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0"
+      ]
+    },
+    {
+      "count": 1,
+      "created": "2026-12-21T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "first_seen": "2026-12-21T00:00:00.000Z",
+      "id": "sighting--52a48360-9879-5c13-9243-4e78fa06c91c",
+      "last_seen": "2026-12-21T00:00:00.000Z",
+      "modified": "2026-12-21T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "sighting_of_ref": "indicator--23548166-00a5-5854-96ef-dd5042551c41",
       "spec_version": "2.1",
       "type": "sighting",
       "where_sighted_refs": [
@@ -44195,7 +44979,7 @@
       ]
     },
     {
-      "count": 4,
+      "count": 5,
       "created": "2026-12-17T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-17T00:00:00.000Z",
@@ -47597,7 +48381,7 @@
       ]
     },
     {
-      "count": 24,
+      "count": 26,
       "created": "2026-12-20T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-20T00:00:00.000Z",
@@ -48569,7 +49353,7 @@
       ]
     },
     {
-      "count": 4764,
+      "count": 5053,
       "created": "2026-12-19T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-19T00:00:00.000Z",
@@ -49001,7 +49785,7 @@
       ]
     },
     {
-      "count": 918,
+      "count": 946,
       "created": "2026-12-19T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-19T00:00:00.000Z",
@@ -49199,7 +49983,7 @@
       ]
     },
     {
-      "count": 1,
+      "count": 2,
       "created": "2026-12-21T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-21T00:00:00.000Z",
@@ -50837,6 +51621,24 @@
       ]
     },
     {
+      "count": 1,
+      "created": "2026-12-21T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "first_seen": "2026-12-21T00:00:00.000Z",
+      "id": "sighting--e82bcfde-e3ee-5423-ba86-26f7850a39b6",
+      "last_seen": "2026-12-21T00:00:00.000Z",
+      "modified": "2026-12-21T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "sighting_of_ref": "indicator--4ab1ef31-706e-5b2a-b52b-063ede604a93",
+      "spec_version": "2.1",
+      "type": "sighting",
+      "where_sighted_refs": [
+        "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0"
+      ]
+    },
+    {
       "count": 2,
       "created": "2026-12-17T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
@@ -51143,7 +51945,7 @@
       ]
     },
     {
-      "count": 4,
+      "count": 5,
       "created": "2026-12-21T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-21T00:00:00.000Z",
