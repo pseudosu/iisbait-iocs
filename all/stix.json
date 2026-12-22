@@ -573,7 +573,7 @@
     {
       "created": "2026-12-16T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
-      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
       "id": "indicator--06e15123-73c6-5c2f-839a-3a20efeb07b8",
       "indicator_types": [
         "malicious-activity"
@@ -593,7 +593,7 @@
     {
       "created": "2026-12-13T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
-      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
       "id": "indicator--070d756c-a83d-54cf-b2f4-554482eeb729",
       "indicator_types": [
         "malicious-activity"
@@ -971,7 +971,7 @@
     {
       "created": "2026-12-19T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
-      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
       "id": "indicator--0aaf85c8-175e-57a7-80a0-559a09754eb2",
       "indicator_types": [
         "malicious-activity"
@@ -1157,6 +1157,25 @@
       "spec_version": "2.1",
       "type": "indicator",
       "valid_from": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "indicator--0c501d77-d15f-586c-98ba-2ec33bee1235",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-22T00:00:00.000Z",
+      "name": "139.162.140.102",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[ipv4-addr:value = '139.162.140.102']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-22T00:00:00.000Z",
+      "valid_until": "2027-01-21T00:00:00.000Z"
     },
     {
       "created": "2026-12-15T00:00:00.000Z",
@@ -2315,7 +2334,7 @@
     {
       "created": "2026-12-20T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
-      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
       "id": "indicator--1ac3d4c5-e9ef-552a-84df-ccf891ff9fa6",
       "indicator_types": [
         "malicious-activity"
@@ -2354,7 +2373,7 @@
     {
       "created": "2026-12-17T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
-      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
       "id": "indicator--1ae5403f-445b-59f3-9858-08ae5daabde9",
       "indicator_types": [
         "malicious-activity"
@@ -2822,6 +2841,25 @@
       "type": "indicator",
       "valid_from": "2026-12-19T00:00:00.000Z",
       "valid_until": "2027-01-18T00:00:00.000Z"
+    },
+    {
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "indicator--2002166a-9de5-5d74-8036-e6449f12327d",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-22T00:00:00.000Z",
+      "name": "139.162.140.102",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[ipv4-addr:value = '139.162.140.102']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-22T00:00:00.000Z",
+      "valid_until": "2027-01-21T00:00:00.000Z"
     },
     {
       "created": "2026-12-19T00:00:00.000Z",
@@ -3941,7 +3979,7 @@
     {
       "created": "2026-12-17T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
-      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
       "id": "indicator--2cfd4f2a-d68e-50c7-a7c4-989ea54dc159",
       "indicator_types": [
         "malicious-activity"
@@ -4263,7 +4301,7 @@
     {
       "created": "2026-12-16T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
-      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
       "id": "indicator--304f5f04-ef16-5c11-9272-2f98c33a6891",
       "indicator_types": [
         "malicious-activity"
@@ -4732,6 +4770,26 @@
       "type": "indicator",
       "valid_from": "2026-12-14T00:00:00.000Z",
       "valid_until": "2027-01-14T00:00:00.000Z"
+    },
+    {
+      "created": "2026-12-16T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
+      "id": "indicator--3617ce58-c927-5ed1-99fe-c18a479ea273",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-16T00:00:00.000Z",
+      "name": "94.72.102.59:80",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[ipv4-addr:value = '94.72.102.59' AND network-traffic:dst_port = 80]",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-16T00:00:00.000Z",
+      "valid_until": "2027-01-15T00:00:00.000Z"
     },
     {
       "created": "2026-12-12T00:00:00.000Z",
@@ -5663,7 +5721,7 @@
     {
       "created": "2026-12-16T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
-      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
       "id": "indicator--3e16b8e8-b69d-5c59-9a21-ab3c2dbf9e67",
       "indicator_types": [
         "malicious-activity"
@@ -6438,7 +6496,7 @@
     {
       "created": "2026-12-15T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
-      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
       "id": "indicator--473bc5a4-9676-5f78-9bac-e07f1b73d0c5",
       "indicator_types": [
         "malicious-activity"
@@ -8679,6 +8737,26 @@
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
       "pattern": "[url:value = 'https://range-miscellaneous-wrapped-terminology.trycloudflare.com/payload/fanzeal_dig.py']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-15T00:00:00.000Z",
+      "valid_until": "2027-01-14T00:00:00.000Z"
+    },
+    {
+      "created": "2026-12-15T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
+      "id": "indicator--635d3992-8936-51b1-a088-fae702008c4d",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "15.235.0.52:80",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[ipv4-addr:value = '15.235.0.52' AND network-traffic:dst_port = 80]",
       "pattern_type": "stix",
       "spec_version": "2.1",
       "type": "indicator",
@@ -11084,7 +11162,7 @@
     {
       "created": "2026-12-22T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
-      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
       "id": "indicator--7d71e460-7c00-55a4-9783-b2423a553d41",
       "indicator_types": [
         "malicious-activity"
@@ -12779,6 +12857,26 @@
       "valid_until": "2027-01-15T00:00:00.000Z"
     },
     {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
+      "id": "indicator--8fd3d0f3-6645-5f56-bf75-65c7f9a29101",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-19T00:00:00.000Z",
+      "name": "91.197.98.188:9047",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[ipv4-addr:value = '91.197.98.188' AND network-traffic:dst_port = 9047]",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-19T00:00:00.000Z",
+      "valid_until": "2027-01-18T00:00:00.000Z"
+    },
+    {
       "created": "2026-12-22T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "indicator--8fdecbf5-6031-5175-aef2-80ae62c1ed4c",
@@ -12990,7 +13088,7 @@
     {
       "created": "2026-12-18T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
-      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
       "id": "indicator--92654996-5ac6-51d0-bbed-7ddf5b613f96",
       "indicator_types": [
         "malicious-activity"
@@ -13681,6 +13779,26 @@
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
       "pattern": "[ipv4-addr:value = '200.69.35.189']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-22T00:00:00.000Z",
+      "valid_until": "2027-01-21T00:00:00.000Z"
+    },
+    {
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
+      "id": "indicator--9c04b2ec-6cc0-59cc-bcee-7f4ca0b514ce",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-22T00:00:00.000Z",
+      "name": "78.47.153.117:80",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[ipv4-addr:value = '78.47.153.117' AND network-traffic:dst_port = 80]",
       "pattern_type": "stix",
       "spec_version": "2.1",
       "type": "indicator",
@@ -15526,7 +15644,7 @@
     {
       "created": "2026-12-19T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
-      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
       "id": "indicator--b579f7c8-5344-5043-84ac-8f09311f0784",
       "indicator_types": [
         "malicious-activity"
@@ -16961,7 +17079,7 @@
     {
       "created": "2026-12-19T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
-      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
       "id": "indicator--c6947f49-5e2c-57d2-a037-278100270a19",
       "indicator_types": [
         "malicious-activity"
@@ -17209,7 +17327,7 @@
     {
       "created": "2026-12-19T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
-      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
       "id": "indicator--c9e9c291-5d0b-5212-b1e0-ccf9211ae20c",
       "indicator_types": [
         "malicious-activity"
@@ -18375,6 +18493,26 @@
       "type": "indicator",
       "valid_from": "2026-12-17T00:00:00.000Z",
       "valid_until": "2027-01-16T00:00:00.000Z"
+    },
+    {
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
+      "id": "indicator--d9dd8386-a71c-571d-9518-1448d2b11707",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-22T00:00:00.000Z",
+      "name": "78.47.153.117:8081",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[ipv4-addr:value = '78.47.153.117' AND network-traffic:dst_port = 8081]",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-22T00:00:00.000Z",
+      "valid_until": "2027-01-21T00:00:00.000Z"
     },
     {
       "created": "2026-12-15T00:00:00.000Z",
@@ -20681,9 +20819,28 @@
       "valid_until": "2027-01-19T00:00:00.000Z"
     },
     {
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "indicator--ef8be996-00c7-506a-b219-ed247d148e79",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-22T00:00:00.000Z",
+      "name": "92.5.50.60",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[ipv4-addr:value = '92.5.50.60']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-22T00:00:00.000Z",
+      "valid_until": "2027-01-21T00:00:00.000Z"
+    },
+    {
       "created": "2026-12-21T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
-      "description": "Command-and-control endpoint recovered from the code of the file with this SHA-256 by an analyst's static analysis (the file was not run, the address not contacted).",
+      "description": "Command-and-control endpoint recovered from the code of a captured file by an analyst's static analysis (the file was not run, the address not contacted).",
       "id": "indicator--efd2d8f2-e578-5a85-957b-c7ae5a8cb05f",
       "indicator_types": [
         "malicious-activity"
@@ -22326,6 +22483,22 @@
       "valid_until": "2027-01-19T00:00:00.000Z"
     },
     {
+      "created": "2026-12-16T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Endpoint recovered from the code of a captured file by static analysis.",
+      "id": "infrastructure--002b0cd5-16c3-5052-b609-5e21adb815fb",
+      "infrastructure_types": [
+        "command-and-control"
+      ],
+      "modified": "2026-12-16T00:00:00.000Z",
+      "name": "94.72.102.59:80",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "infrastructure"
+    },
+    {
       "created": "2026-12-21T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "description": "Endpoint recovered from the code of a captured file by static analysis.",
@@ -22351,6 +22524,22 @@
       ],
       "modified": "2026-12-22T00:00:00.000Z",
       "name": "136.243.47.235",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "infrastructure"
+    },
+    {
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Endpoint recovered from the code of a captured file by static analysis.",
+      "id": "infrastructure--17c22121-c207-5e86-b0fd-6e774c231032",
+      "infrastructure_types": [
+        "command-and-control"
+      ],
+      "modified": "2026-12-22T00:00:00.000Z",
+      "name": "78.47.153.117:8081",
       "object_marking_refs": [
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
@@ -22511,6 +22700,22 @@
       ],
       "modified": "2026-12-17T00:00:00.000Z",
       "name": "103.151.53.149",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "infrastructure"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Endpoint recovered from the code of a captured file by static analysis.",
+      "id": "infrastructure--455a23f3-d103-5972-8447-625da1338eea",
+      "infrastructure_types": [
+        "command-and-control"
+      ],
+      "modified": "2026-12-19T00:00:00.000Z",
+      "name": "91.197.98.188:9047",
       "object_marking_refs": [
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
@@ -22687,6 +22892,38 @@
       ],
       "modified": "2026-12-21T00:00:00.000Z",
       "name": "bright-millennium-observations-summaries.trycloudflare.com",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "infrastructure"
+    },
+    {
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Endpoint recovered from the code of a captured file by static analysis.",
+      "id": "infrastructure--77c45f9c-e615-5cde-96a2-bf4301077945",
+      "infrastructure_types": [
+        "command-and-control"
+      ],
+      "modified": "2026-12-22T00:00:00.000Z",
+      "name": "78.47.153.117:80",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "infrastructure"
+    },
+    {
+      "created": "2026-12-15T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Endpoint recovered from the code of a captured file by static analysis.",
+      "id": "infrastructure--8830701b-c1fc-53c6-9e4e-72dc51e6629c",
+      "infrastructure_types": [
+        "command-and-control"
+      ],
+      "modified": "2026-12-15T00:00:00.000Z",
+      "name": "15.235.0.52:80",
       "object_marking_refs": [
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
@@ -23030,6 +23267,20 @@
       "type": "infrastructure"
     },
     {
+      "created": "2026-12-15T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Analyst label for the file; a description of what it does, not an attribution.",
+      "id": "malware--04a07354-0ac9-5fc4-afe5-05f4059484e7",
+      "is_family": false,
+      "modified": "2026-12-16T00:00:00.000Z",
+      "name": "NemPoller stager (c2.ashx relay)",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "malware"
+    },
+    {
       "created": "2026-12-14T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "malware--0bfeeaf5-22d8-566b-92b1-16e8beeeb413",
@@ -23097,6 +23348,20 @@
       "type": "malware"
     },
     {
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Analyst label for the file; a description of what it does, not an attribution.",
+      "id": "malware--66c4f1b3-0636-5edc-a4d6-56e3fcf146f8",
+      "is_family": false,
+      "modified": "2026-12-22T00:00:00.000Z",
+      "name": "XMRig miner dropper (PowerShell tasking loop)",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "malware"
+    },
+    {
       "created": "2026-12-16T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "description": "Analyst label for the file; a description of what it does, not an attribution.",
@@ -23117,6 +23382,20 @@
       "is_family": true,
       "modified": "2026-12-21T00:00:00.000Z",
       "name": "mirai",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "malware"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Analyst label for the file; a description of what it does, not an attribution.",
+      "id": "malware--7c2cceda-07a7-5f80-960a-18020c3767c5",
+      "is_family": false,
+      "modified": "2026-12-19T00:00:00.000Z",
+      "name": "NemesIIS X-Cmd cradle (payload download host)",
       "object_marking_refs": [
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
@@ -23550,6 +23829,20 @@
       ],
       "relationship_type": "indicates",
       "source_ref": "indicator--f684d5d1-d696-55fe-b5f4-70982d87ed50",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--041d8f05-bef3-51fa-bf8b-a9d6db662613",
+      "modified": "2026-12-22T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--d9dd8386-a71c-571d-9518-1448d2b11707",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
       "type": "relationship"
@@ -25655,6 +25948,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--2202154b-751a-5a54-8fff-3ca5c8cf7f45",
+      "modified": "2026-12-22T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--9c04b2ec-6cc0-59cc-bcee-7f4ca0b514ce",
+      "spec_version": "2.1",
+      "target_ref": "infrastructure--77c45f9c-e615-5cde-96a2-bf4301077945",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-14T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--223614a2-caa1-5143-bc3a-72881878bca9",
@@ -26971,6 +27278,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--352abbbc-f7f0-5f0b-8bbc-bde40265a4b7",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--a4008c0c-4a46-5c73-8c3d-ca52c00e964e",
+      "spec_version": "2.1",
+      "target_ref": "malware--92b3e870-2c6e-5ced-9b93-c35fd8238f03",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-17T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--353b6c73-8cf5-592d-8db6-0acb623690f2",
@@ -27237,6 +27558,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-16T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--3a22b136-9c52-54ad-b863-6acca575ea80",
+      "modified": "2026-12-16T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--3617ce58-c927-5ed1-99fe-c18a479ea273",
+      "spec_version": "2.1",
+      "target_ref": "infrastructure--002b0cd5-16c3-5052-b609-5e21adb815fb",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-17T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--3a3b0199-b69c-5d50-9b7c-60278fbd7b51",
@@ -27402,6 +27737,20 @@
       "source_ref": "indicator--0c230758-3640-5f4a-b513-9f7417398b27",
       "spec_version": "2.1",
       "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-15T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--3d312cc6-4ca0-5a85-8507-e9f3b497986b",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--635d3992-8936-51b1-a088-fae702008c4d",
+      "spec_version": "2.1",
+      "target_ref": "malware--04a07354-0ac9-5fc4-afe5-05f4059484e7",
       "type": "relationship"
     },
     {
@@ -28903,6 +29252,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-18T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--521b2072-cfd1-58e8-8a93-f19f83f253a0",
+      "modified": "2026-12-18T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--44996e63-b799-5bcc-82ce-40226b4d244a",
+      "spec_version": "2.1",
+      "target_ref": "malware--92b3e870-2c6e-5ced-9b93-c35fd8238f03",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-19T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--5230f013-3379-5b96-96d9-32cd6f489698",
@@ -29267,6 +29630,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--56924d49-3956-5488-976b-f80e29f8e32e",
+      "modified": "2026-12-22T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--9c04b2ec-6cc0-59cc-bcee-7f4ca0b514ce",
+      "spec_version": "2.1",
+      "target_ref": "malware--66c4f1b3-0636-5edc-a4d6-56e3fcf146f8",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-16T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--569d112b-d908-5747-80ff-eb24a06d9f0a",
@@ -29278,6 +29655,20 @@
       "source_ref": "indicator--86fc98b5-b85b-552a-b36a-dff805b96483",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--56e222fc-5d1f-538e-9978-624b7ea5d797",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--785db498-2eeb-5551-b177-1e878c8733b1",
+      "spec_version": "2.1",
+      "target_ref": "malware--92b3e870-2c6e-5ced-9b93-c35fd8238f03",
       "type": "relationship"
     },
     {
@@ -29586,6 +29977,20 @@
       "source_ref": "indicator--303ddc0c-6120-5e28-82b3-0fb1c66d48fb",
       "spec_version": "2.1",
       "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-16T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--5ce0974b-5a0d-5ea4-8454-10f5b38f26ab",
+      "modified": "2026-12-16T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--3617ce58-c927-5ed1-99fe-c18a479ea273",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
       "type": "relationship"
     },
     {
@@ -30650,6 +31055,20 @@
       "source_ref": "indicator--2d01d071-7378-58a4-9726-0f9d93b806b3",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-16T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--6bb87968-0b29-5600-8f0d-431e4d1b976b",
+      "modified": "2026-12-16T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--3617ce58-c927-5ed1-99fe-c18a479ea273",
+      "spec_version": "2.1",
+      "target_ref": "malware--04a07354-0ac9-5fc4-afe5-05f4059484e7",
       "type": "relationship"
     },
     {
@@ -33677,6 +34096,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--94d85cfb-cacf-578f-ac01-7e8620048ee8",
+      "modified": "2026-12-22T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--0c501d77-d15f-586c-98ba-2ec33bee1235",
+      "spec_version": "2.1",
+      "target_ref": "campaign--4e5bbc93-fcd0-5d2b-a339-4e645ca3caf1",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-19T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--94f49d21-85f1-5772-a0ec-f7afcc61a853",
@@ -34010,6 +34443,20 @@
       "source_ref": "indicator--fe1173ce-dcf1-5e0e-836e-f523a599ae51",
       "spec_version": "2.1",
       "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--98014d4e-9ec0-5a15-939b-8a3c4cb720c6",
+      "modified": "2026-12-22T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--ef8be996-00c7-506a-b219-ed247d148e79",
+      "spec_version": "2.1",
+      "target_ref": "campaign--5e9135e6-1b43-5949-9a81-8cc399a82668",
       "type": "relationship"
     },
     {
@@ -34405,6 +34852,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--9b1b7a9a-5b25-5afc-9c13-3f91046276d8",
+      "modified": "2026-12-22T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--d9dd8386-a71c-571d-9518-1448d2b11707",
+      "spec_version": "2.1",
+      "target_ref": "infrastructure--17c22121-c207-5e86-b0fd-6e774c231032",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-14T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--9b87059a-ee15-55b3-8f96-3f26745e5b4d",
@@ -34626,6 +35087,20 @@
       "source_ref": "indicator--f2b7bea7-e170-5d0a-bc7d-8ef2475b3e59",
       "spec_version": "2.1",
       "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--9f64f776-1efb-55fa-94f7-0a9cc43c75fd",
+      "modified": "2026-12-22T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--2002166a-9de5-5d74-8036-e6449f12327d",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
       "type": "relationship"
     },
     {
@@ -35074,6 +35549,20 @@
       "source_ref": "indicator--d6654afa-03b6-5e42-a34b-d19d05fad24e",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--a5c15836-1abe-5d2c-bf6a-054ffa9e1ec7",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--8fd3d0f3-6645-5f56-bf75-65c7f9a29101",
+      "spec_version": "2.1",
+      "target_ref": "infrastructure--455a23f3-d103-5972-8447-625da1338eea",
       "type": "relationship"
     },
     {
@@ -36071,6 +36560,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--b419d56d-273e-5fa6-95d7-869ef4d29e68",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--df90219e-25d8-5dff-a081-2306320ab592",
+      "spec_version": "2.1",
+      "target_ref": "malware--92b3e870-2c6e-5ced-9b93-c35fd8238f03",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-22T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--b41c7c1f-8799-51d9-b57e-7966fefd9265",
@@ -36150,6 +36653,20 @@
       ],
       "relationship_type": "indicates",
       "source_ref": "indicator--18cbefc6-0a41-589c-9ec3-e046e1807a7f",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-15T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--b4f7701e-6a25-5d96-9826-078680a996b7",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--635d3992-8936-51b1-a088-fae702008c4d",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
       "type": "relationship"
@@ -36334,6 +36851,20 @@
       "source_ref": "indicator--649ce292-a301-5ae8-a5c1-758752af2d59",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-18T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--b7d2f7ca-972f-549a-9221-5b0c0cb659f8",
+      "modified": "2026-12-18T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--955ae612-f62f-5d38-ae1a-f643cfec6592",
+      "spec_version": "2.1",
+      "target_ref": "malware--92b3e870-2c6e-5ced-9b93-c35fd8238f03",
       "type": "relationship"
     },
     {
@@ -37174,6 +37705,20 @@
       "source_ref": "indicator--46d3414b-8add-5cf2-a15b-f0803e8bd3b4",
       "spec_version": "2.1",
       "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--c278b89f-15d3-506f-8ee5-f3c275592eb4",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--8fd3d0f3-6645-5f56-bf75-65c7f9a29101",
+      "spec_version": "2.1",
+      "target_ref": "malware--7c2cceda-07a7-5f80-960a-18020c3767c5",
       "type": "relationship"
     },
     {
@@ -39207,6 +39752,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--dc796184-83e7-5bfd-8dad-32b5bd3425c7",
+      "modified": "2026-12-22T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--d9dd8386-a71c-571d-9518-1448d2b11707",
+      "spec_version": "2.1",
+      "target_ref": "malware--66c4f1b3-0636-5edc-a4d6-56e3fcf146f8",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-17T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--dcabb356-5c58-5dc2-be2f-dc8b44ff2cca",
@@ -39440,6 +39999,20 @@
       ],
       "relationship_type": "indicates",
       "source_ref": "indicator--d1a421b9-07c5-53bc-9252-0cb6593d74d0",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--dfd47d00-9bb7-5c39-82d6-6d08c2d085c8",
+      "modified": "2026-12-22T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--9c04b2ec-6cc0-59cc-bcee-7f4ca0b514ce",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
       "type": "relationship"
@@ -39792,6 +40365,20 @@
       "source_ref": "indicator--fb376041-5722-54c0-80a6-a7603d13707e",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-15T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--e55a1ef4-2ab2-5c41-b76f-be6535d1f255",
+      "modified": "2026-12-15T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--635d3992-8936-51b1-a088-fae702008c4d",
+      "spec_version": "2.1",
+      "target_ref": "infrastructure--8830701b-c1fc-53c6-9e4e-72dc51e6629c",
       "type": "relationship"
     },
     {
@@ -40238,6 +40825,20 @@
       ],
       "relationship_type": "indicates",
       "source_ref": "indicator--e2cb1083-149a-5333-ae05-bdca2c58b531",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-19T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--ebaadab7-f7e5-59c4-9709-2efd022840f5",
+      "modified": "2026-12-19T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--8fd3d0f3-6645-5f56-bf75-65c7f9a29101",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
       "type": "relationship"
@@ -41637,7 +42238,7 @@
       ]
     },
     {
-      "count": 10,
+      "count": 11,
       "created": "2026-12-21T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-21T00:00:00.000Z",
@@ -42465,7 +43066,7 @@
       ]
     },
     {
-      "count": 858,
+      "count": 924,
       "created": "2026-12-21T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-21T00:00:00.000Z",
@@ -42573,7 +43174,7 @@
       ]
     },
     {
-      "count": 21,
+      "count": 24,
       "created": "2026-12-21T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-21T00:00:00.000Z",
@@ -46695,7 +47296,7 @@
       ]
     },
     {
-      "count": 3,
+      "count": 12,
       "created": "2026-12-22T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-22T00:00:00.000Z",
@@ -46886,6 +47487,24 @@
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
       "sighting_of_ref": "indicator--977fd4c3-099d-536e-86a6-cd41c482c882",
+      "spec_version": "2.1",
+      "type": "sighting",
+      "where_sighted_refs": [
+        "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0"
+      ]
+    },
+    {
+      "count": 3,
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "first_seen": "2026-12-22T00:00:00.000Z",
+      "id": "sighting--4c9aba71-7537-508d-9b99-3ae26503dc6c",
+      "last_seen": "2026-12-22T00:00:00.000Z",
+      "modified": "2026-12-22T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "sighting_of_ref": "indicator--ef8be996-00c7-506a-b219-ed247d148e79",
       "spec_version": "2.1",
       "type": "sighting",
       "where_sighted_refs": [
@@ -47253,7 +47872,7 @@
       ]
     },
     {
-      "count": 16,
+      "count": 19,
       "created": "2026-12-22T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-22T00:00:00.000Z",
@@ -50367,7 +50986,7 @@
       ]
     },
     {
-      "count": 458,
+      "count": 470,
       "created": "2026-12-21T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-21T00:00:00.000Z",
@@ -52203,7 +52822,7 @@
       ]
     },
     {
-      "count": 11,
+      "count": 15,
       "created": "2026-12-22T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-22T00:00:00.000Z",
@@ -54543,7 +55162,7 @@
       ]
     },
     {
-      "count": 19,
+      "count": 22,
       "created": "2026-12-22T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-22T00:00:00.000Z",
@@ -54734,6 +55353,24 @@
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
       "sighting_of_ref": "indicator--cbecef6f-514c-5e16-91f8-dc8db768ced7",
+      "spec_version": "2.1",
+      "type": "sighting",
+      "where_sighted_refs": [
+        "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0"
+      ]
+    },
+    {
+      "count": 1,
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "first_seen": "2026-12-22T00:00:00.000Z",
+      "id": "sighting--bf0b0e61-4426-5bb9-bbe3-984164495711",
+      "last_seen": "2026-12-22T00:00:00.000Z",
+      "modified": "2026-12-22T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "sighting_of_ref": "indicator--0c501d77-d15f-586c-98ba-2ec33bee1235",
       "spec_version": "2.1",
       "type": "sighting",
       "where_sighted_refs": [
@@ -55119,7 +55756,7 @@
       ]
     },
     {
-      "count": 19411,
+      "count": 19428,
       "created": "2026-12-19T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-19T00:00:00.000Z",
@@ -55587,7 +56224,7 @@
       ]
     },
     {
-      "count": 2010,
+      "count": 2052,
       "created": "2026-12-19T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-19T00:00:00.000Z",
@@ -57650,6 +58287,24 @@
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
       "sighting_of_ref": "indicator--56a6f4e0-3c6a-5f40-88ff-e98aee0c854e",
+      "spec_version": "2.1",
+      "type": "sighting",
+      "where_sighted_refs": [
+        "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0"
+      ]
+    },
+    {
+      "count": 640,
+      "created": "2026-12-22T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "first_seen": "2026-12-22T00:00:00.000Z",
+      "id": "sighting--e9faabb0-2fb7-55f8-9922-5fc19fcdd5e0",
+      "last_seen": "2026-12-22T00:00:00.000Z",
+      "modified": "2026-12-22T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "sighting_of_ref": "indicator--2002166a-9de5-5d74-8036-e6449f12327d",
       "spec_version": "2.1",
       "type": "sighting",
       "where_sighted_refs": [
