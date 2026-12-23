@@ -1,6 +1,6 @@
 # NemesIIS (CVE-2026-142748)
 
-Indicators for requests and files aimed at **NemesIIS (CVE-2026-142748)**, seen by a network of low-interaction honeypots that imitate unpatched Windows servers. Nothing sent to a honeypot is ever executed. Last update: **2026-12-22**.
+Indicators for requests and files aimed at **NemesIIS (CVE-2026-142748)**, seen by a network of low-interaction honeypots that imitate unpatched Windows servers. Nothing sent to a honeypot is ever executed. Last update: **2026-12-23**.
 
 | File | What it holds |
 |---|---|
