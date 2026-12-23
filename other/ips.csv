@@ -12,7 +12,7 @@ ip,kind,first_seen,last_seen,requests,user_agents
 103.122.255.38,scan,2026-12-21,2026-12-21,1,Python WinRM client
 103.125.241.43,scan,2026-12-14,2026-12-14,1,
 103.138.13.175,scan,2026-12-19,2026-12-19,1,Mozilla/5.0
-103.140.2.115,exploit,2026-12-23,2026-12-23,3,Mozilla/5.0
+103.140.2.115,exploit,2026-12-23,2026-12-23,5,Mozilla/5.0
 103.140.23.77,scan,2026-12-17,2026-12-17,1,Python WinRM client
 103.16.248.198,scan,2026-12-16,2026-12-16,1,Python WinRM client
 103.168.75.194,exploit,2026-12-20,2026-12-20,1,r00ts3c-owned-you
@@ -94,7 +94,7 @@ ip,kind,first_seen,last_seen,requests,user_agents
 117.233.154.105,exploit,2026-12-15,2026-12-15,1,Mozilla/5.0
 117.233.226.238,exploit,2026-12-17,2026-12-17,3,Mozilla/5.0
 117.238.100.232,exploit,2026-12-19,2026-12-19,1,Mozilla/5.0
-117.241.53.169,exploit,2026-12-23,2026-12-23,3,Mozilla/5.0
+117.241.53.169,exploit,2026-12-23,2026-12-23,4,Mozilla/5.0
 117.247.136.251,exploit,2026-12-18,2026-12-18,1,Mozilla/5.0
 117.247.23.72,scan,2026-12-22,2026-12-22,1,Python WinRM client
 117.248.253.42,exploit,2026-12-15,2026-12-16,27,Mozilla/5.0
@@ -167,6 +167,7 @@ ip,kind,first_seen,last_seen,requests,user_agents
 138.122.191.95,exploit,2026-12-19,2026-12-19,1,Mozilla/5.0
 139.135.43.166,exploit,2026-12-20,2026-12-20,1,
 139.135.44.240,exploit,2026-12-17,2026-12-17,1,"Hello, World"
+139.9.160.204,exploit,2026-12-23,2026-12-23,1,
 14.205.104.200,exploit,2026-12-17,2026-12-17,1,
 14.248.71.187,scan,2026-12-22,2026-12-22,1,Python WinRM client
 14.38.76.93,exploit,2026-12-21,2026-12-21,1,r00ts3c-owned-you
@@ -532,6 +533,7 @@ ip,kind,first_seen,last_seen,requests,user_agents
 2.56.55.69,exploit,2026-12-14,2026-12-14,1,Mozilla/5.0
 2.57.122.148,scan,2026-12-15,2026-12-15,2,"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.4.1 Safari/605.1.15 | Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0"
 2.57.17.113,scan,2026-12-23,2026-12-23,4,Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)
+2.57.17.134,scan,2026-12-23,2026-12-23,4,Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)
 2.57.17.209,scan,2026-12-21,2026-12-21,4,Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)
 2.57.17.52,scan,2026-12-19,2026-12-19,4,Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)
 20.102.90.53,scan,2026-12-19,2026-12-19,1,Mozilla/5.0 zgrab/0.x
@@ -623,7 +625,7 @@ ip,kind,first_seen,last_seen,requests,user_agents
 200.138.46.164,scan,2026-12-21,2026-12-21,4,Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)
 200.138.46.249,scan,2026-12-14,2026-12-14,1,
 200.39.132.50,exploit,2026-12-18,2026-12-18,1,Mozilla/5.0
-200.39.132.87,exploit,2026-12-23,2026-12-23,11,Mozilla/5.0
+200.39.132.87,exploit,2026-12-23,2026-12-23,12,Mozilla/5.0
 200.39.132.95,exploit,2026-12-19,2026-12-19,2,Mozilla/5.0
 200.39.134.121,exploit,2026-12-18,2026-12-22,2,Mozilla/5.0
 200.39.134.128,exploit,2026-12-22,2026-12-22,1,Mozilla/5.0
@@ -656,7 +658,7 @@ ip,kind,first_seen,last_seen,requests,user_agents
 200.59.93.144,exploit,2026-12-18,2026-12-18,1,Mozilla/5.0
 200.59.93.173,exploit,2026-12-20,2026-12-20,33,Mozilla/5.0
 200.59.93.177,exploit,2026-12-18,2026-12-18,4,Mozilla/5.0
-200.59.93.180,exploit,2026-12-23,2026-12-23,9,Mozilla/5.0
+200.59.93.180,exploit,2026-12-23,2026-12-23,13,Mozilla/5.0
 200.59.93.232,exploit,2026-12-17,2026-12-19,141,Mozilla/5.0
 200.59.93.246,exploit,2026-12-19,2026-12-19,2,Mozilla/5.0
 200.59.93.3,exploit,2026-12-14,2026-12-14,1,Mozilla/5.0
@@ -731,11 +733,11 @@ ip,kind,first_seen,last_seen,requests,user_agents
 200.81.182.232,exploit,2026-12-17,2026-12-17,1,Mozilla/5.0
 200.81.182.249,exploit,2026-12-14,2026-12-14,2,Mozilla/5.0
 200.81.182.52,exploit,2026-12-14,2026-12-14,1,Mozilla/5.0
-200.81.183.179,exploit,2026-12-22,2026-12-23,14,Mozilla/5.0
+200.81.183.179,exploit,2026-12-22,2026-12-23,16,Mozilla/5.0
 200.81.183.82,exploit,2026-12-15,2026-12-15,1,Mozilla/5.0
 200.81.189.140,exploit,2026-12-14,2026-12-14,6,Mozilla/5.0
 200.81.191.124,exploit,2026-12-15,2026-12-15,5,Mozilla/5.0
-200.81.191.138,exploit,2026-12-23,2026-12-23,1,Mozilla/5.0
+200.81.191.138,exploit,2026-12-23,2026-12-23,3,Mozilla/5.0
 200.81.191.162,exploit,2026-12-21,2026-12-21,23,Mozilla/5.0
 200.81.191.179,exploit,2026-12-16,2026-12-16,2,Mozilla/5.0
 200.81.191.194,exploit,2026-12-20,2026-12-20,28,Mozilla/5.0
@@ -746,6 +748,7 @@ ip,kind,first_seen,last_seen,requests,user_agents
 200.81.191.94,exploit,2026-12-18,2026-12-18,1,Mozilla/5.0
 200.82.135.18,exploit,2026-12-21,2026-12-21,1,Mozilla/5.0
 200.82.149.15,exploit,2026-12-20,2026-12-21,4,Mozilla/5.0
+200.82.181.114,exploit,2026-12-23,2026-12-23,1,Mozilla/5.0
 200.82.181.241,exploit,2026-12-19,2026-12-19,1,Mozilla/5.0
 200.82.213.224,exploit,2026-12-19,2026-12-20,2,Mozilla/5.0
 200.82.227.7,exploit,2026-12-16,2026-12-19,4,Mozilla/5.0
@@ -831,7 +834,7 @@ ip,kind,first_seen,last_seen,requests,user_agents
 216.244.250.84,exploit,2026-12-18,2026-12-18,1,Mozilla/5.0
 216.244.254.109,exploit,2026-12-17,2026-12-17,1,Mozilla/5.0
 216.244.254.165,exploit,2026-12-19,2026-12-19,49,Mozilla/5.0
-216.244.254.187,exploit,2026-12-23,2026-12-23,1,Mozilla/5.0
+216.244.254.187,exploit,2026-12-23,2026-12-23,2,Mozilla/5.0
 216.244.254.62,exploit,2026-12-14,2026-12-14,6,Mozilla/5.0
 216.244.254.71,exploit,2026-12-23,2026-12-23,38,Mozilla/5.0
 216.244.255.169,exploit,2026-12-22,2026-12-23,29,Mozilla/5.0
@@ -1076,7 +1079,7 @@ ip,kind,first_seen,last_seen,requests,user_agents
 64.89.163.12,exploit,2026-12-18,2026-12-19,3,
 64.91.249.79,scan,2026-12-18,2026-12-18,1,
 65.52.39.28,scan,2026-12-22,2026-12-22,2,Mozilla/5.0 (Macintosh; Intel Mac OS X 14.4; rv:125.0) Gecko/20100101 Firefox/125.0 | Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
-66.150.198.163,scan,2026-12-22,2026-12-23,3,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126
+66.150.198.163,scan,2026-12-22,2026-12-23,4,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126
 69.5.169.101,scan,2026-12-18,2026-12-18,4,Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)
 69.5.169.107,scan,2026-12-18,2026-12-18,5,Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)
 69.5.169.11,scan,2026-12-19,2026-12-19,4,Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)
@@ -1106,6 +1109,7 @@ ip,kind,first_seen,last_seen,requests,user_agents
 69.5.169.59,scan,2026-12-18,2026-12-18,5,Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)
 69.5.169.71,scan,2026-12-14,2026-12-14,3,Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)
 69.5.169.72,scan,2026-12-16,2026-12-16,1,
+69.5.169.75,scan,2026-12-23,2026-12-23,4,Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)
 69.5.169.79,scan,2026-12-20,2026-12-20,4,Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)
 69.5.169.80,scan,2026-12-21,2026-12-21,4,Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)
 69.5.169.81,scan,2026-12-21,2026-12-21,4,Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)
@@ -1138,6 +1142,7 @@ ip,kind,first_seen,last_seen,requests,user_agents
 77.67.26.180,scan,2026-12-19,2026-12-19,4,Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)
 77.67.26.21,scan,2026-12-19,2026-12-19,4,Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)
 78.153.140.251,scan,2026-12-23,2026-12-23,1,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.5845.140 Safari/537.36"
+78.153.140.252,scan,2026-12-23,2026-12-23,1,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.5845.140 Safari/537.36"
 78.81.134.25,exploit,2026-12-22,2026-12-22,1,Mozilla/5.0
 79.183.9.62,exploit,2026-12-20,2026-12-22,4,Mozilla/5.0
 79.183.9.71,exploit,2026-12-23,2026-12-23,1,Mozilla/5.0
