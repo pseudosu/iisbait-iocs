@@ -1,6 +1,6 @@
 # IIS2Bleed (CVE-2026-145705)
 
-Indicators for requests and files aimed at **IIS2Bleed (CVE-2026-145705)**, seen by a network of low-interaction honeypots that imitate unpatched Windows servers. Nothing sent to a honeypot is ever executed. Last update: **2026-12-23**.
+Indicators for requests and files aimed at **IIS2Bleed (CVE-2026-145705)**, seen by a network of low-interaction honeypots that imitate unpatched Windows servers. Nothing sent to a honeypot is ever executed. Last update: **2026-12-24**.
 
 | File | What it holds |
 |---|---|

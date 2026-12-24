@@ -1,12 +1,12 @@
 # Observed exploitation indicators, by vector
 
-Indicators collected by low-interaction honeypots that imitate unpatched Windows servers (IIS, ASP.NET, SharePoint). Sensors in several regions contribute to the same set. Nothing sent to a honeypot is ever executed. Updated automatically. Last update: **2026-12-23**.
+Indicators collected by low-interaction honeypots that imitate unpatched Windows servers (IIS, ASP.NET, SharePoint). Sensors in several regions contribute to the same set. Nothing sent to a honeypot is ever executed. Updated automatically. Last update: **2026-12-24**.
 
 Each vector is the thing the attack was aimed at, taken from the request that carried it. A request that matches several is filed under the first of the list below; a captured file is listed under every vector whose request delivered it, and an extracted file under its parent's.
 
 | Vector | Directory | Addresses | Files | URLs |
 |---|---|---|---|---|
-| NemesIIS (CVE-2026-142748) | [`nemesiis/`](nemesiis/) | 419 | 131 | 71 |
+| NemesIIS (CVE-2026-142748) | [`nemesiis/`](nemesiis/) | 423 | 131 | 71 |
 | IIS2Bleed (CVE-2026-145705) | [`iis2bleed/`](iis2bleed/) | 6 | 0 | 0 |
 | SharePoint (ToolShell and related) | [`sharepoint/`](sharepoint/) | 71 | 0 | 0 |
 | React2Shell | [`react2shell/`](react2shell/) | 15 | 0 | 0 |

@@ -1,6 +1,6 @@
 # Other exploit activity
 
-Indicators for requests and files aimed at **Other exploit activity**, seen by a network of low-interaction honeypots that imitate unpatched Windows servers. Nothing sent to a honeypot is ever executed. Last update: **2026-12-23**.
+Indicators for requests and files aimed at **Other exploit activity**, seen by a network of low-interaction honeypots that imitate unpatched Windows servers. Nothing sent to a honeypot is ever executed. Last update: **2026-12-24**.
 
 | File | What it holds |
 |---|---|
