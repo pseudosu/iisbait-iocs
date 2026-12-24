@@ -40,6 +40,7 @@ Working directory on a node: `/tmp/.knode`; marker files `/tmp/.hd_once` and `/t
 
 ## Addresses that sent the exploit to the honeypot
 
+- `12.111.31.98`
 - `144.91.106.106`
 - `146.59.144.68`
 - `16.112.244.240`
