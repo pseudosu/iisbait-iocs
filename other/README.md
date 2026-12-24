@@ -4,10 +4,10 @@ Indicators for requests and files aimed at **Other exploit activity**, seen by a
 
 | File | What it holds |
 |---|---|
-| `ips.txt` | 685 addresses seen sending exploit requests (one per line) |
-| `ips.csv` | all 1275 addresses, with kind (`exploit` or `scan`: only probes or tool checks), first and last seen, request count and user agents |
-| `hashes.csv` | 26 captured files: SHA-256, file name, type, size, download URL, VirusTotal and sandbox links, family |
-| `urls.csv` | 21 download URLs (query strings removed) and the file each served |
+| `ips.txt` | 687 addresses seen sending exploit requests (one per line) |
+| `ips.csv` | all 1279 addresses, with kind (`exploit` or `scan`: only probes or tool checks), first and last seen, request count and user agents |
+| `hashes.csv` | 27 captured files: SHA-256, file name, type, size, download URL, VirusTotal and sandbox links, family |
+| `urls.csv` | 22 download URLs (query strings removed) and the file each served |
 | `c2.csv`, `c2.txt` | 7 command-and-control endpoints (host:port) an analyst recovered from the code of a captured file by static analysis; the file was never run and the address never contacted. The file itself may be withheld, then sha256 is empty. Columns: value, ip, port, sha256, family_or_label (a short description, not an attribution), first_seen (day the file was first captured), method |
 | `stix.json` | the same as a STIX 2.1 bundle, TLP:CLEAR (TLP 2.0 marking), one campaign for this vector, a sighting per address, infrastructure for download hosts and C2 endpoints; address and URL indicators expire 30 days after the last activity |
 
