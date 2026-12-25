@@ -5,7 +5,7 @@ Indicators for requests and files aimed at **SharePoint (ToolShell and related)*
 | File | What it holds |
 |---|---|
 | `ips.txt` | 3 addresses seen sending exploit requests (one per line) |
-| `ips.csv` | all 80 addresses, with kind (`exploit` or `scan`: only probes or tool checks), first and last seen, request count and user agents |
+| `ips.csv` | all 81 addresses, with kind (`exploit` or `scan`: only probes or tool checks), first and last seen, request count and user agents |
 | `hashes.csv` | 0 captured files: SHA-256, file name, type, size, download URL, VirusTotal and sandbox links, family |
 | `urls.csv` | 0 download URLs (query strings removed) and the file each served |
 | `c2.csv`, `c2.txt` | 0 command-and-control endpoints (host:port) an analyst recovered from the code of a captured file by static analysis; the file was never run and the address never contacted. The file itself may be withheld, then sha256 is empty. Columns: value, ip, port, sha256, family_or_label (a short description, not an attribution), first_seen (day the file was first captured), method |
