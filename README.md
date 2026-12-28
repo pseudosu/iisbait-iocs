@@ -1,16 +1,16 @@
 # Observed exploitation indicators, by vector
 
-Indicators collected by low-interaction honeypots that imitate unpatched Windows servers (IIS, ASP.NET, SharePoint). Sensors in several regions contribute to the same set. Nothing sent to a honeypot is ever executed. Updated automatically. Last update: **2026-12-27**.
+Indicators collected by low-interaction honeypots that imitate unpatched Windows servers (IIS, ASP.NET, SharePoint). Sensors in several regions contribute to the same set. Nothing sent to a honeypot is ever executed. Updated automatically. Last update: **2026-12-28**.
 
 Each vector is the thing the attack was aimed at, taken from the request that carried it. A request that matches several is filed under the first of the list below; a captured file is listed under every vector whose request delivered it, and an extracted file under its parent's.
 
 | Vector | Directory | Addresses | Files | URLs |
 |---|---|---|---|---|
-| NemesIIS (CVE-2026-142748) | [`nemesiis/`](nemesiis/) | 612 | 736 | 117 |
+| NemesIIS (CVE-2026-142748) | [`nemesiis/`](nemesiis/) | 612 | 743 | 117 |
 | IIS2Bleed (CVE-2026-145705) | [`iis2bleed/`](iis2bleed/) | 6 | 0 | 0 |
-| SharePoint (ToolShell and related) | [`sharepoint/`](sharepoint/) | 114 | 0 | 0 |
+| SharePoint (ToolShell and related) | [`sharepoint/`](sharepoint/) | 115 | 0 | 0 |
 | React2Shell | [`react2shell/`](react2shell/) | 45 | 11 | 11 |
-| Other exploit activity | [`other/`](other/) | 1663 | 147 | 60 |
+| Other exploit activity | [`other/`](other/) | 1670 | 147 | 60 |
 
 `all/` holds the same rows for every vector in one file each, with a `vector` column, and one STIX 2.1 bundle (also at `stix/bundle.json`). `c2.csv` lists command-and-control endpoints that an analyst read out of the code of a captured file by static analysis (never run, never contacted); each is a confirmed finding about that file, and a label there describes the file, it does not attribute it.
 
