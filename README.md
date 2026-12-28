@@ -6,7 +6,7 @@ Each vector is the thing the attack was aimed at, taken from the request that ca
 
 | Vector | Directory | Addresses | Files | URLs |
 |---|---|---|---|---|
-| NemesIIS (CVE-2026-142748) | [`nemesiis/`](nemesiis/) | 654 | 924 | 126 |
+| NemesIIS (CVE-2026-142748) | [`nemesiis/`](nemesiis/) | 659 | 932 | 128 |
 | IIS2Bleed (CVE-2026-145705) | [`iis2bleed/`](iis2bleed/) | 6 | 0 | 0 |
 | SharePoint (ToolShell and related) | [`sharepoint/`](sharepoint/) | 121 | 0 | 0 |
 | React2Shell | [`react2shell/`](react2shell/) | 47 | 11 | 11 |
