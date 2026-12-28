@@ -1406,7 +1406,7 @@
       "indicator_types": [
         "malicious-activity"
       ],
-      "modified": "2026-12-24T00:00:00.000Z",
+      "modified": "2026-12-28T00:00:00.000Z",
       "name": "44.196.244.69",
       "object_marking_refs": [
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
@@ -1416,7 +1416,7 @@
       "spec_version": "2.1",
       "type": "indicator",
       "valid_from": "2026-12-24T00:00:00.000Z",
-      "valid_until": "2027-01-23T00:00:00.000Z"
+      "valid_until": "2027-01-27T00:00:00.000Z"
     },
     {
       "created": "2026-12-26T00:00:00.000Z",
@@ -1875,6 +1875,25 @@
       "type": "indicator",
       "valid_from": "2026-12-21T00:00:00.000Z",
       "valid_until": "2027-01-22T00:00:00.000Z"
+    },
+    {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "indicator--122aac49-1715-5814-a486-a8afba56fb34",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-28T00:00:00.000Z",
+      "name": "http://luky.kiasoe-loop.net/cPYlSSe/FIDNY/jKk1Hd",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[url:value = 'http://luky.kiasoe-loop.net/cPYlSSe/FIDNY/jKk1Hd']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "valid_until": "2027-01-27T00:00:00.000Z"
     },
     {
       "created": "2026-12-19T00:00:00.000Z",
@@ -4675,6 +4694,24 @@
       "valid_from": "2026-12-27T00:00:00.000Z"
     },
     {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "indicator--26fabc49-a775-590c-af80-8cf22d09ad67",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-28T00:00:00.000Z",
+      "name": "79e1e64a51dbaec2d724f76c9e2d8e1110662a82866ae90987770dc82de96ea0",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '79e1e64a51dbaec2d724f76c9e2d8e1110662a82866ae90987770dc82de96ea0']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-28T00:00:00.000Z"
+    },
+    {
       "created": "2026-12-26T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "indicator--270823fb-9dcc-5d68-9a79-619bf996d055",
@@ -5031,7 +5068,7 @@
       "indicator_types": [
         "malicious-activity"
       ],
-      "modified": "2026-12-26T00:00:00.000Z",
+      "modified": "2026-12-28T00:00:00.000Z",
       "name": "80.210.43.22",
       "object_marking_refs": [
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
@@ -5041,7 +5078,7 @@
       "spec_version": "2.1",
       "type": "indicator",
       "valid_from": "2026-12-16T00:00:00.000Z",
-      "valid_until": "2027-01-25T00:00:00.000Z"
+      "valid_until": "2027-01-27T00:00:00.000Z"
     },
     {
       "created": "2026-12-23T00:00:00.000Z",
@@ -7578,6 +7615,25 @@
       "valid_from": "2026-12-16T00:00:00.000Z"
     },
     {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "indicator--3f971770-b53e-54a8-9636-c01884a69be6",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-28T00:00:00.000Z",
+      "name": "https://www.kiasoe-loop.net/qlf2s/ZfoNfTR/vM7Oss",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[url:value = 'https://www.kiasoe-loop.net/qlf2s/ZfoNfTR/vM7Oss']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "valid_until": "2027-01-27T00:00:00.000Z"
+    },
+    {
       "created": "2026-12-27T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "indicator--3fae40bc-c855-5c91-ae4a-74d85cd84acf",
@@ -8092,6 +8148,24 @@
       "spec_version": "2.1",
       "type": "indicator",
       "valid_from": "2026-12-26T00:00:00.000Z"
+    },
+    {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "indicator--435ae66f-39ad-5c16-9187-b1718d9ee5a9",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-28T00:00:00.000Z",
+      "name": "5240b68567ae74b846f8467513d02692e660fce5793c5b60fa608f4df1356da7",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '5240b68567ae74b846f8467513d02692e660fce5793c5b60fa608f4df1356da7']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-28T00:00:00.000Z"
     },
     {
       "created": "2026-12-20T00:00:00.000Z",
@@ -13372,6 +13446,24 @@
       "valid_from": "2026-12-22T00:00:00.000Z"
     },
     {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "indicator--6e4e79d3-c5ca-57ad-b6a6-c396c4d1a4c2",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-28T00:00:00.000Z",
+      "name": "4c918eefc41fca2f5e7418046b56153e53c2d9e803753beda6280eb5f57f023f",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '4c918eefc41fca2f5e7418046b56153e53c2d9e803753beda6280eb5f57f023f']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-28T00:00:00.000Z"
+    },
+    {
       "created": "2026-12-19T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "indicator--6e7dc8c6-ede9-55f9-bd64-9ab24128b9d8",
@@ -16273,6 +16365,24 @@
       "type": "indicator",
       "valid_from": "2026-12-20T00:00:00.000Z",
       "valid_until": "2027-01-19T00:00:00.000Z"
+    },
+    {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "indicator--83e77d3e-2b05-52b6-8503-17870db7d6ef",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-28T00:00:00.000Z",
+      "name": "fe18342eaa8c94f4e9d7e87b63c6724f39b88c74262be613421e02ae8987652c",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = 'fe18342eaa8c94f4e9d7e87b63c6724f39b88c74262be613421e02ae8987652c']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-28T00:00:00.000Z"
     },
     {
       "created": "2026-12-27T00:00:00.000Z",
@@ -20826,6 +20936,24 @@
       "valid_until": "2027-01-24T00:00:00.000Z"
     },
     {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "indicator--adf3e901-b26c-5a18-8394-edfdc1fb01c9",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-28T00:00:00.000Z",
+      "name": "c6992d9a63b5cb4c2f19ae49b99585c8e16d378252e6ba3661e82ac5eddc8b1d",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = 'c6992d9a63b5cb4c2f19ae49b99585c8e16d378252e6ba3661e82ac5eddc8b1d']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-28T00:00:00.000Z"
+    },
+    {
       "created": "2026-12-21T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "indicator--ae25c43a-cf0f-5a96-a966-3b841cab9714",
@@ -23345,6 +23473,24 @@
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
       "pattern": "[file:hashes.'SHA-256' = 'afa00a51ee4aa4584d2b6dde5457cc0e7b26cde0edb6ed24a92779f01dca3283']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-28T00:00:00.000Z"
+    },
+    {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "indicator--c2f5269c-2666-599f-94fb-c239354c6f9f",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-28T00:00:00.000Z",
+      "name": "3205e688dde7d730ebd45d7ce98232d38171148c9badfa05df3a5d182dfcc3e8",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '3205e688dde7d730ebd45d7ce98232d38171148c9badfa05df3a5d182dfcc3e8']",
       "pattern_type": "stix",
       "spec_version": "2.1",
       "type": "indicator",
@@ -30571,6 +30717,22 @@
       "type": "infrastructure"
     },
     {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Host that served a captured file when it was fetched; it may be a compromised or abused third-party service.",
+      "id": "infrastructure--0e0b652f-61d6-50e1-8919-d5bd4db258c0",
+      "infrastructure_types": [
+        "hosting-malware"
+      ],
+      "modified": "2026-12-28T00:00:00.000Z",
+      "name": "www.kiasoe-loop.net",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "infrastructure"
+    },
+    {
       "created": "2026-12-24T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "description": "Host that served a captured file when it was fetched; it may be a compromised or abused third-party service.",
@@ -31476,6 +31638,22 @@
       ],
       "modified": "2026-12-25T00:00:00.000Z",
       "name": "cdn.showopenai.com",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "spec_version": "2.1",
+      "type": "infrastructure"
+    },
+    {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "description": "Host that served a captured file when it was fetched; it may be a compromised or abused third-party service.",
+      "id": "infrastructure--eb8db26f-485e-5c98-b313-a5d0bd9de773",
+      "infrastructure_types": [
+        "hosting-malware"
+      ],
+      "modified": "2026-12-28T00:00:00.000Z",
+      "name": "luky.kiasoe-loop.net",
       "object_marking_refs": [
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
@@ -33202,6 +33380,20 @@
     {
       "created": "2026-12-28T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--0a556922-8397-5376-8dd7-f8fa2bc6badb",
+      "modified": "2026-12-28T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--122aac49-1715-5814-a486-a8afba56fb34",
+      "spec_version": "2.1",
+      "target_ref": "infrastructure--eb8db26f-485e-5c98-b313-a5d0bd9de773",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--0a5a60fb-4a49-5bcd-9b58-e9b9b07b9b1e",
       "modified": "2026-12-28T00:00:00.000Z",
       "object_marking_refs": [
@@ -34147,6 +34339,20 @@
       ],
       "relationship_type": "indicates",
       "source_ref": "indicator--df7f1498-4c2f-5d4a-9155-34c61e8c9cd7",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--14b5858d-6819-5934-9899-37759093635d",
+      "modified": "2026-12-28T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--3f971770-b53e-54a8-9636-c01884a69be6",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
       "type": "relationship"
@@ -38296,6 +38502,20 @@
       "type": "relationship"
     },
     {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--3d318ca1-7b60-59ee-aaf5-ddcd9d716288",
+      "modified": "2026-12-28T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--3f971770-b53e-54a8-9636-c01884a69be6",
+      "spec_version": "2.1",
+      "target_ref": "infrastructure--0e0b652f-61d6-50e1-8919-d5bd4db258c0",
+      "type": "relationship"
+    },
+    {
       "created": "2026-12-16T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--3d33ca37-9e9e-591a-a64a-55ae30407db8",
@@ -38333,6 +38553,20 @@
       ],
       "relationship_type": "indicates",
       "source_ref": "indicator--139ec6fb-a725-59c1-9861-3a4995b61f41",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--3d9d8652-0e15-55d3-9aac-055dd11065dc",
+      "modified": "2026-12-28T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--6e4e79d3-c5ca-57ad-b6a6-c396c4d1a4c2",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
       "type": "relationship"
@@ -38697,6 +38931,20 @@
       ],
       "relationship_type": "indicates",
       "source_ref": "indicator--933204fb-38a1-54ac-b6d9-1940be84d70e",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--41727482-77e5-5f4d-8b40-698bc357e2f4",
+      "modified": "2026-12-28T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--435ae66f-39ad-5c16-9187-b1718d9ee5a9",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
       "type": "relationship"
@@ -42001,6 +42249,20 @@
       ],
       "relationship_type": "indicates",
       "source_ref": "indicator--709b357a-1f75-5c90-9952-fdcdc2564ab4",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--629679b5-0f82-5cdf-af15-adacbd6ae3c8",
+      "modified": "2026-12-28T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--adf3e901-b26c-5a18-8394-edfdc1fb01c9",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
       "type": "relationship"
@@ -45601,6 +45863,20 @@
       "source_ref": "indicator--8bd3b4bf-8ed3-59d0-88aa-72ddc618d30d",
       "spec_version": "2.1",
       "target_ref": "infrastructure--d35f8daa-f82b-5c41-a874-76fb4460d78e",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--899c2272-93f3-5ee6-bb66-00e01e86961d",
+      "modified": "2026-12-28T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--26fabc49-a775-590c-af80-8cf22d09ad67",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
       "type": "relationship"
     },
     {
@@ -51416,6 +51692,20 @@
     {
       "created": "2026-12-28T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--c3f93dc6-545d-56b5-acbf-fd7cdfae4048",
+      "modified": "2026-12-28T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--122aac49-1715-5814-a486-a8afba56fb34",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--c3f94fc2-b02f-555a-aaaa-6a3bbd2de9b1",
       "modified": "2026-12-28T00:00:00.000Z",
       "object_marking_refs": [
@@ -55980,6 +56270,20 @@
     {
       "created": "2026-12-28T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--efc2e392-77b4-59b7-84ab-f90e08b57d16",
+      "modified": "2026-12-28T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--c2f5269c-2666-599f-94fb-c239354c6f9f",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "id": "relationship--efc49540-6f2a-559f-9ee4-13f5152d0080",
       "modified": "2026-12-28T00:00:00.000Z",
       "object_marking_refs": [
@@ -56393,6 +56697,20 @@
       ],
       "relationship_type": "indicates",
       "source_ref": "indicator--be967ee0-921e-5ed5-beb8-2a91a8a64723",
+      "spec_version": "2.1",
+      "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-28T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--f5c8f6c7-fc24-5f6f-8bda-8766b31d8dba",
+      "modified": "2026-12-28T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--83e77d3e-2b05-52b6-8503-17870db7d6ef",
       "spec_version": "2.1",
       "target_ref": "campaign--db506732-0b1c-57b9-b8a0-7c165bf181dd",
       "type": "relationship"
@@ -64950,13 +65268,13 @@
       ]
     },
     {
-      "count": 140,
+      "count": 156,
       "created": "2026-12-16T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-16T00:00:00.000Z",
       "id": "sighting--a7865f08-5a23-5d78-bdae-bc9dda51c261",
-      "last_seen": "2026-12-26T00:00:00.000Z",
-      "modified": "2026-12-26T00:00:00.000Z",
+      "last_seen": "2026-12-28T00:00:00.000Z",
+      "modified": "2026-12-28T00:00:00.000Z",
       "object_marking_refs": [
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
@@ -66372,7 +66690,7 @@
       ]
     },
     {
-      "count": 43545,
+      "count": 43727,
       "created": "2026-12-19T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-19T00:00:00.000Z",
@@ -66642,7 +66960,7 @@
       ]
     },
     {
-      "count": 13531,
+      "count": 13647,
       "created": "2026-12-19T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-19T00:00:00.000Z",
@@ -66822,13 +67140,13 @@
       ]
     },
     {
-      "count": 1,
+      "count": 20,
       "created": "2026-12-24T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-24T00:00:00.000Z",
       "id": "sighting--ce661eff-4941-5c80-9d21-1625bfd6972c",
-      "last_seen": "2026-12-24T00:00:00.000Z",
-      "modified": "2026-12-24T00:00:00.000Z",
+      "last_seen": "2026-12-28T00:00:00.000Z",
+      "modified": "2026-12-28T00:00:00.000Z",
       "object_marking_refs": [
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
@@ -68640,7 +68958,7 @@
       ]
     },
     {
-      "count": 439,
+      "count": 511,
       "created": "2026-12-27T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-27T00:00:00.000Z",
