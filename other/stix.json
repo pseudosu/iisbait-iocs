@@ -16420,7 +16420,7 @@
       "indicator_types": [
         "malicious-activity"
       ],
-      "modified": "2026-12-29T00:00:00.000Z",
+      "modified": "2026-12-30T00:00:00.000Z",
       "name": "130.12.182.5",
       "object_marking_refs": [
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
@@ -16430,7 +16430,7 @@
       "spec_version": "2.1",
       "type": "indicator",
       "valid_from": "2026-12-23T00:00:00.000Z",
-      "valid_until": "2027-01-28T00:00:00.000Z"
+      "valid_until": "2027-01-29T00:00:00.000Z"
     },
     {
       "created": "2026-12-14T00:00:00.000Z",
@@ -18611,6 +18611,25 @@
       "type": "indicator",
       "valid_from": "2026-12-15T00:00:00.000Z",
       "valid_until": "2027-01-14T00:00:00.000Z"
+    },
+    {
+      "created": "2026-12-30T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "indicator--da1ca996-6c0c-5957-9700-ecc2c42480fb",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "modified": "2026-12-30T00:00:00.000Z",
+      "name": "85.11.167.206",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "pattern": "[ipv4-addr:value = '85.11.167.206']",
+      "pattern_type": "stix",
+      "spec_version": "2.1",
+      "type": "indicator",
+      "valid_from": "2026-12-30T00:00:00.000Z",
+      "valid_until": "2027-01-29T00:00:00.000Z"
     },
     {
       "created": "2026-12-24T00:00:00.000Z",
@@ -28439,6 +28458,20 @@
       ],
       "relationship_type": "indicates",
       "source_ref": "indicator--e8f56fcb-79e7-5dbe-b8c8-052489caf13f",
+      "spec_version": "2.1",
+      "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
+      "type": "relationship"
+    },
+    {
+      "created": "2026-12-30T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "id": "relationship--4af77b9a-520f-5c83-b0e9-10dff2a16494",
+      "modified": "2026-12-30T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "relationship_type": "indicates",
+      "source_ref": "indicator--da1ca996-6c0c-5957-9700-ecc2c42480fb",
       "spec_version": "2.1",
       "target_ref": "campaign--73969b7f-9bad-5f51-a3bf-a3fd967a1759",
       "type": "relationship"
@@ -52104,6 +52137,24 @@
       ]
     },
     {
+      "count": 7,
+      "created": "2026-12-30T00:00:00.000Z",
+      "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
+      "first_seen": "2026-12-30T00:00:00.000Z",
+      "id": "sighting--9cdbf020-f9bf-5a3f-b2fb-376060ba4a6c",
+      "last_seen": "2026-12-30T00:00:00.000Z",
+      "modified": "2026-12-30T00:00:00.000Z",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ],
+      "sighting_of_ref": "indicator--da1ca996-6c0c-5957-9700-ecc2c42480fb",
+      "spec_version": "2.1",
+      "type": "sighting",
+      "where_sighted_refs": [
+        "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0"
+      ]
+    },
+    {
       "count": 3,
       "created": "2026-12-20T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
@@ -53526,13 +53577,13 @@
       ]
     },
     {
-      "count": 529,
+      "count": 543,
       "created": "2026-12-23T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-23T00:00:00.000Z",
       "id": "sighting--b35f0fb6-121c-5edd-a3e9-be50af06eda6",
-      "last_seen": "2026-12-29T00:00:00.000Z",
-      "modified": "2026-12-29T00:00:00.000Z",
+      "last_seen": "2026-12-30T00:00:00.000Z",
+      "modified": "2026-12-30T00:00:00.000Z",
       "object_marking_refs": [
         "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
       ],
@@ -55128,7 +55179,7 @@
       ]
     },
     {
-      "count": 21,
+      "count": 23,
       "created": "2026-12-29T00:00:00.000Z",
       "created_by_ref": "identity--1f2628be-54d8-5b8d-a6b5-5ba9128400f0",
       "first_seen": "2026-12-29T00:00:00.000Z",
