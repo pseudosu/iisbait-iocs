@@ -6,11 +6,11 @@ Each vector is the thing the attack was aimed at, taken from the request that ca
 
 | Vector | Directory | Addresses | Files | URLs |
 |---|---|---|---|---|
-| NemesIIS (CVE-2026-142748) | [`nemesiis/`](nemesiis/) | 1189 | 1798 | 115 |
+| NemesIIS (CVE-2026-142748) | [`nemesiis/`](nemesiis/) | 1199 | 1804 | 115 |
 | IIS2Bleed (CVE-2026-145705) | [`iis2bleed/`](iis2bleed/) | 10 | 0 | 0 |
 | SharePoint (ToolShell and related) | [`sharepoint/`](sharepoint/) | 158 | 1 | 0 |
 | React2Shell | [`react2shell/`](react2shell/) | 63 | 11 | 11 |
-| Other exploit activity | [`other/`](other/) | 2207 | 404 | 65 |
+| Other exploit activity | [`other/`](other/) | 2210 | 404 | 65 |
 
 `all/` holds the same rows for every vector in one file each, with a `vector` column, and one STIX 2.1 bundle (also at `stix/bundle.json`). `c2.csv` lists command-and-control endpoints that an analyst read out of the code of a captured file by static analysis (never run, never contacted); each is a confirmed finding about that file, and a label there describes the file, it does not attribute it.
 
